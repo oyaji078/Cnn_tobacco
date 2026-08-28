@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1240" viewBox="0 0 1800 1240">
+  <defs>
+    <style>
+      .title { font: 700 30px Arial, sans-serif; fill: #173b2b; }
+      .subtitle { font: 500 16px Arial, sans-serif; fill: #466155; }
+      .head { font: 700 17px Arial, sans-serif; fill: #ffffff; }
+      .name { font: 700 18px Arial, sans-serif; fill: #173b2b; text-anchor: middle; }
+      .line { font: 500 14px Consolas, monospace; fill: #294d3a; }
+      .box { fill: #f8fcf9; stroke: #28734f; stroke-width: 2; }
+      .service { fill: #eff6e8; stroke: #648d32; stroke-width: 2; }
+      .data { fill: #f4f8f1; stroke: #547c38; stroke-width: 2; }
+      .arrow { stroke: #294d3a; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .rel { font: 500 13px Arial, sans-serif; fill: #466155; text-anchor: middle; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#294d3a"/>
+    </marker>
+  </defs>
+  <rect width="1800" height="1240" fill="#ffffff"/>
+  <text x="900" y="45" class="title" text-anchor="middle">Class Diagram Sistem Klasifikasi Penyakit Daun Tembakau</text>
+  <text x="900" y="72" class="subtitle" text-anchor="middle">TobacClassify | Frontend SvelteKit - REST API Go - ONNX Runtime - SQLite</text>
+
+  <rect x="55" y="120" width="300" height="220" rx="8" class="box"/><rect x="55" y="120" width="300" height="42" rx="8" fill="#28734f"/>
+  <text x="205" y="147" class="head" text-anchor="middle">FrontendSvelteKit</text>
+  <text x="75" y="190" class="line">+ scanCamera()</text><text x="75" y="214" class="line">+ uploadImage()</text><text x="75" y="238" class="line">+ showPrediction()</text><text x="75" y="262" class="line">+ showHistory()</text><text x="75" y="286" class="line">+ showDiseaseGuide()</text>
+
+  <rect x="430" y="120" width="330" height="300" rx="8" class="service"/><rect x="430" y="120" width="330" height="42" rx="8" fill="#648d32"/>
+  <text x="595" y="147" class="head" text-anchor="middle">Server</text>
+  <text x="450" y="190" class="line">- store: Store</text><text x="450" y="214" class="line">- inference: Service</text><text x="450" y="238" class="line">- quality: Analyzer</text><text x="450" y="274" class="line">+ Routes(): Handler</text><text x="450" y="298" class="line">+ handlePredict()</text><text x="450" y="322" class="line">+ handleQualityCheck()</text><text x="450" y="346" class="line">+ handleHistory()</text><text x="450" y="370" class="line">+ handleFeedback()</text>
+
+  <rect x="840" y="120" width="330" height="250" rx="8" class="service"/><rect x="840" y="120" width="330" height="42" rx="8" fill="#648d32"/>
+  <text x="1005" y="147" class="head" text-anchor="middle">InferenceService</text>
+  <text x="860" y="190" class="line">- modelPath: string</text><text x="860" y="214" class="line">- modelVersion: string</text><text x="860" y="238" class="line">- classes: []string</text><text x="860" y="274" class="line">+ Predict(input): Result</text><text x="860" y="298" class="line">+ Ready(): bool</text><text x="860" y="322" class="line">+ ModelVersion(): string</text>
+
+  <rect x="1250" y="120" width="330" height="250" rx="8" class="service"/><rect x="1250" y="120" width="330" height="42" rx="8" fill="#648d32"/>
+  <text x="1415" y="147" class="head" text-anchor="middle">Store</text>
+  <text x="1270" y="190" class="line">- DB: SQLite</text><text x="1270" y="230" class="line">+ InsertPrediction(record)</text><text x="1270" y="254" class="line">+ GetHistory(limit)</text><text x="1270" y="278" class="line">+ GetDiseases()</text><text x="1270" y="302" class="line">+ InsertFeedback(input)</text><text x="1270" y="326" class="line">+ GetAdminStats()</text>
+
+  <path d="M355 230 H430" class="arrow"/><text x="392" y="218" class="rel">REST API</text><path d="M760 230 H840" class="arrow"/><text x="800" y="218" class="rel">infer</text><path d="M760 330 H1250" class="arrow"/><text x="1005" y="318" class="rel">persist/query</text>
+
+  <rect x="70" y="500" width="330" height="300" rx="8" class="box"/><rect x="70" y="500" width="330" height="42" rx="8" fill="#28734f"/><text x="235" y="527" class="head" text-anchor="middle">PredictionHistory</text>
+  <text x="90" y="570" class="line">+ ID: int64</text><text x="90" y="594" class="line">+ ImagePath: string</text><text x="90" y="618" class="line">+ PredictedClass: string</text><text x="90" y="642" class="line">+ Confidence: float64</text><text x="90" y="666" class="line">+ ResultStatus: string</text><text x="90" y="690" class="line">+ ModelVersion: string</text><text x="90" y="714" class="line">+ Probabilities: []float64</text><text x="90" y="738" class="line">+ CreatedAt: string</text>
+
+  <rect x="490" y="500" width="330" height="280" rx="8" class="data"/><rect x="490" y="500" width="330" height="42" rx="8" fill="#547c38"/><text x="655" y="527" class="head" text-anchor="middle">DiseaseClass</text>
+  <text x="510" y="570" class="line">+ ClassName: string</text><text x="510" y="594" class="line">+ DisplayName: string</text><text x="510" y="618" class="line">+ ScientificName: string</text><text x="510" y="642" class="line">+ Description: string</text><text x="510" y="666" class="line">+ Symptoms: string</text><text x="510" y="690" class="line">+ Treatment: string</text><text x="510" y="714" class="line">+ Recommendation: string</text><text x="510" y="738" class="line">+ Medicines: []Medicine</text>
+
+  <rect x="910" y="500" width="300" height="230" rx="8" class="data"/><rect x="910" y="500" width="300" height="42" rx="8" fill="#547c38"/><text x="1060" y="527" class="head" text-anchor="middle">Feedback</text>
+  <text x="930" y="570" class="line">+ PredictionID: int64</text><text x="930" y="594" class="line">+ CorrectLabel: string</text><text x="930" y="618" class="line">+ UserNote: string</text><text x="930" y="642" class="line">+ IsValidatedByExpert: bool</text><text x="930" y="666" class="line">+ VerifiedByUserID: int64</text><text x="930" y="690" class="line">+ CreatedAt: string</text>
+
+  <rect x="1300" y="500" width="300" height="205" rx="8" class="data"/><rect x="1300" y="500" width="300" height="42" rx="8" fill="#547c38"/><text x="1450" y="527" class="head" text-anchor="middle">Medicine</text>
+  <text x="1320" y="570" class="line">+ Name: string</text><text x="1320" y="594" class="line">+ ActiveIngredient: string</text><text x="1320" y="618" class="line">+ Category: string</text><text x="1320" y="642" class="line">+ Dosage: string</text><text x="1320" y="666" class="line">+ UsageNote: string</text>
+
+  <rect x="180" y="930" width="300" height="190" rx="8" class="data"/><rect x="180" y="930" width="300" height="42" rx="8" fill="#547c38"/><text x="330" y="957" class="head" text-anchor="middle">User</text><text x="200" y="1000" class="line">+ ID: int64</text><text x="200" y="1024" class="line">+ Name: string</text><text x="200" y="1048" class="line">+ Email: string</text><text x="200" y="1072" class="line">+ Role: string</text>
+  <rect x="700" y="930" width="330" height="215" rx="8" class="data"/><rect x="700" y="930" width="330" height="42" rx="8" fill="#547c38"/><text x="865" y="957" class="head" text-anchor="middle">ModelVersion</text><text x="720" y="1000" class="line">+ ModelName: string</text><text x="720" y="1024" class="line">+ Version: string</text><text x="720" y="1048" class="line">+ Format: string</text><text x="720" y="1072" class="line">+ FilePath: string</text><text x="720" y="1096" class="line">+ Accuracy, MacroF1</text>
+  <path d="M235 800 V880 H655 V500" class="arrow"/><text x="525" y="868" class="rel">has diagnosis detail</text><path d="M400 650 H490" class="arrow"/><text x="445" y="638" class="rel">classifies</text><path d="M820 650 H910" class="arrow"/><text x="865" y="638" class="rel">receives</text><path d="M820 700 H1300" class="arrow"/><text x="1060" y="688" class="rel">contains medicines</text><path d="M1060 730 V900 H865 V930" class="arrow"/><text x="1125" y="885" class="rel">uses model</text><path d="M910 690 H480 V1000" class="arrow"/><text x="680" y="980" class="rel">verified by</text>
+</svg>

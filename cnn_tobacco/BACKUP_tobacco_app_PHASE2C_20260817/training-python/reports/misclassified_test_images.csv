@@ -1,0 +1,6 @@
+no,filename,filepath,true_class,predicted_class,predicted_confidence,true_class_probability,top1_class,top1_probability,top2_class,top2_probability,top3_class,top3_probability,top1_top2_margin
+1,TV3_8_IMG_9301.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1\test\cmv\TV3_8_IMG_9301.jpg,cmv,healthy,0.716138,0.113962,healthy,0.716138,wildfire,0.144074,cmv,0.113962,0.572064
+2,TV3_7_IMG_7904.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1\test\tmv\TV3_7_IMG_7904.jpg,tmv,healthy,0.984413,0.005648,healthy,0.984413,tmv,0.005648,frog_eye,0.004655,0.978765
+3,TV6_11_IMG_7904.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1\test\tmv\TV6_11_IMG_7904.jpg,tmv,healthy,0.906846,0.075780,healthy,0.906846,tmv,0.075780,brown_spot,0.012476,0.831066
+4,TV3_1_IMG_8977.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1\test\wildfire\TV3_1_IMG_8977.jpg,wildfire,frog_eye,0.887949,0.035210,frog_eye,0.887949,wildfire,0.035210,cmv,0.025986,0.852739
+5,TV6_2_IMG_8977.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1\test\wildfire\TV6_2_IMG_8977.jpg,wildfire,frog_eye,0.949861,0.022147,frog_eye,0.949861,wildfire,0.022147,brown_spot,0.011305,0.927714

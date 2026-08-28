@@ -1,0 +1,33 @@
+flowchart TD
+    Start((Mulai)) --> Open[Buka aplikasi TobacClassify]
+    Open --> Source{Pilih sumber citra}
+    Source --> Camera[Ambil foto melalui kamera]
+    Source --> Upload[Unggah gambar]
+    Camera --> Validate[Backend menerima dan memvalidasi citra]
+    Upload --> Validate
+    Validate --> Valid{Format dan kualitas valid?}
+    Valid -->|Tidak| Reject[Tampilkan alasan penolakan]
+    Reject --> Source
+    Valid -->|Ya| Preprocess[Preprocessing: RGB, normalisasi, resize 224 x 224]
+    Preprocess --> Infer[Inferensi EfficientNetV2B0 ONNX]
+    Infer --> Result[Tentukan kelas, confidence, probabilitas, dan status hasil]
+    Result --> Save[Simpan gambar, hasil, dan model version ke SQLite]
+    Save --> Detail[Ambil detail penyakit dan rekomendasi]
+    Detail --> Display[Tampilkan prediksi, gejala, penanganan, dan heatmap indikatif]
+    Display --> Again{Analisis gambar lain?}
+    Again -->|Ya| Source
+    Again -->|Tidak| End((Selesai))
+
+    Login[Admin login] --> AdminMenu[Dashboard admin]
+    AdminMenu --> Review[Lihat riwayat prediksi]
+    Review --> Feedback[Kirim feedback dan label benar]
+    Feedback --> Verified{Divalidasi ahli?}
+    Verified -->|Ya| Metrics[Hitung evaluasi lapangan dan kandidat retraining]
+    Verified -->|Tidak| Review
+
+    classDef user fill:#e8f3ed,stroke:#28734f,color:#163527
+    classDef system fill:#eff6e8,stroke:#648d32,color:#163527
+    classDef decision fill:#fff4d8,stroke:#bd7b18,color:#163527
+    class Open,Source,Camera,Upload,Display,Again,Login,AdminMenu,Review,Feedback user
+    class Validate,Reject,Preprocess,Infer,Result,Save,Detail,Metrics system
+    class Valid,Verified decision

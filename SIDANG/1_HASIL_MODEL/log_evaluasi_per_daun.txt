@@ -1,0 +1,104 @@
+==============================================================================
+EVALUASI LEVEL SOURCE LEAF - MODEL 6 KELAS (snapshot_2.keras)
+==============================================================================
+Model    : D:\cnn_tobacco\cnn_tobacco\tobacco-leaf-disease-app\training-python\models\best\best_model.keras
+Metode   : rata-rata vektor probability antar view, lalu argmax
+Pembanding: majority voting
+
+==============================================================================
+1. INFERENCE TEST SET
+==============================================================================
+  Urutan kelas  : ['brown_spot', 'cmv', 'frog_eye', 'healthy', 'tmv', 'wildfire']
+  Output shape  : (None, 6)
+  Jumlah gambar : 178
+  Shuffle=False, tanpa augmentasi, normalisasi di dalam model.
+
+==============================================================================
+2. PENGELOMPOKAN PER SOURCE LEAF
+==============================================================================
+  Total daun sumber : 120
+  Sebaran jumlah view per daun: {1: 62, 2: 58}
+  [PASS] setiap daun punya true class yang konsisten di semua view
+
+==============================================================================
+3. PREDIKSI LEAF-LEVEL (probability averaging)
+==============================================================================
+  Total daun   : 120
+  Benar        : 112
+  Salah        : 8
+  Accuracy     : 0.933333  (112/120)
+
+  Pembanding majority voting: 114/120 = 0.950000
+  Kasus seri pada voting    : 8 dari 120
+  Dengan hanya 2 view per daun, voting hampir selalu seri 1-1 dan
+  terpaksa jatuh ke confidence tertinggi. Itu sebabnya probability
+  averaging dipakai sebagai metode utama, bukan voting.
+
+  Daun yang salah setelah penggabungan:
+     IMG_0148             cmv -> frog_eye (conf rata-rata 0.4523)
+     IMG_1153             cmv -> wildfire (conf rata-rata 0.4722)
+     IMG_9144             cmv -> wildfire (conf rata-rata 0.4576)
+     IMG_9455             wildfire -> brown_spot (conf rata-rata 0.4099)
+     unit_687             cmv -> tmv (conf rata-rata 0.9363)
+     unit_718             frog_eye -> cmv (conf rata-rata 0.5834)
+     unit_773             wildfire -> frog_eye (conf rata-rata 0.9697)
+     unit_782             wildfire -> tmv (conf rata-rata 0.8788)
+
+==============================================================================
+4. METRIK LEAF-LEVEL
+==============================================================================
+  kelas         precision    recall        f1   support   harapan
+  --------------------------------------------------------------
+  brown_spot       0.9524    1.0000    0.9756        20        20
+  cmv              0.9412    0.8000    0.8649        20        20
+  frog_eye         0.9048    0.9500    0.9268        20        20
+  healthy          1.0000    1.0000    1.0000        20        20
+  tmv              0.9091    1.0000    0.9524        20        20
+  wildfire         0.8947    0.8500    0.8718        20        20
+  --------------------------------------------------------------
+  macro avg        0.9337    0.9333    0.9319       120
+  weighted F1                          0.9319
+  accuracy                             0.9333
+
+  [PASS] support daun sesuai harapan (20/20/20/20/20/20 = 120)
+
+==============================================================================
+5. CONFUSION MATRIX LEAF-LEVEL
+==============================================================================
+        brown_spo        cmv   frog_eye    healthy        tmv   wildfire
+  brown_spot         20          0          0          0          0          0
+  cmv                 0         16          1          0          1          2
+  frog_eye            0          1         19          0          0          0
+  healthy             0          0          0         20          0          0
+  tmv                 0          0          0          0         20          0
+  wildfire            1          0          1          0          1         17
+
+==============================================================================
+8. TIGA DAUN YANG SEBELUMNYA BERMASALAH
+==============================================================================
+  IMG_9301: tidak ditemukan di test set.
+  IMG_7904: tidak ditemukan di test set.
+  IMG_8977: tidak ditemukan di test set.
+
+==============================================================================
+9. PERBANDINGAN IMAGE LEVEL vs LEAF LEVEL
+==============================================================================
+  IMAGE LEVEL
+    model: snapshot_2.keras
+    178 gambar
+    accuracy = 164/178 = 92.1348%
+    macro F1 = 0.9234
+
+  LEAF LEVEL
+    120 daun
+    accuracy = 112/120 = 93.3333%
+    macro F1 = 0.9319
+
+==============================================================================
+FILE LAPORAN
+==============================================================================
+  D:\cnn_tobacco\cnn_tobacco\tobacco-leaf-disease-app\training-python\reports\leaf_level_confusion_matrix.png
+  D:\cnn_tobacco\cnn_tobacco\tobacco-leaf-disease-app\training-python\reports\leaf_level_classification_report.txt
+  D:\cnn_tobacco\cnn_tobacco\tobacco-leaf-disease-app\training-python\reports\leaf_level_predictions.csv
+
+  Tidak ada training, tidak ada perubahan dataset/model/config.

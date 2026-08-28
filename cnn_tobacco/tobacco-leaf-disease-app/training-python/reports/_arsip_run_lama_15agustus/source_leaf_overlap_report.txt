@@ -1,0 +1,62 @@
+==============================================================================
+AUDIT DATA LEAKAGE BERDASARKAN SOURCE LEAF ID
+==============================================================================
+Dataset : D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1
+Kelas   : ['brown_spot', 'cmv', 'frog_eye', 'healthy', 'tmv', 'wildfire']
+Metode  : regex IMG_?\d+ pada nama file (BUKAN hash file, karena
+          TV3 dan TV6 adalah file berbeda dari daun yang sama)
+Sifat   : read-only, tidak ada file dataset yang diubah
+
+==============================================================================
+1-4. HITUNGAN PER SPLIT
+==============================================================================
+  split        file    daun unik     daun >1 tampilan
+  ----------------------------------------------------
+  train         567          283                  282
+  val            72           36                   36
+  test           72           36                   36
+  ----------------------------------------------------
+  TOTAL         711          355
+
+  Semua 711 file cocok pola IMG_?\d+. Tidak ada file yang luput dari audit.
+
+==============================================================================
+8. HITUNGAN PER KELAS PER SPLIT
+==============================================================================
+  kelas         train img  train leaf  val img  val leaf  test img  test leaf
+  --------------------------------------------------------------------------
+  brown_spot           80          40       10         5        10          5
+  cmv                  82          41       10         5        10          5
+  frog_eye             80          40       10         5        10          5
+  healthy              80          40       10         5        10          5
+  tmv                 103          51       14         7        14          7
+  wildfire            142          71       18         9        18          9
+
+==============================================================================
+5-7. PEMERIKSAAN OVERLAP SOURCE LEAF ANTAR SPLIT
+==============================================================================
+
+  TRAIN n VAL: 0 daun sumber
+
+  TRAIN n TEST: 0 daun sumber
+
+  VAL n TEST: 0 daun sumber
+
+==============================================================================
+9. SATU SOURCE_ID DENGAN LABEL KELAS BERBEDA
+==============================================================================
+  Tidak ada source_id yang muncul di lebih dari satu kelas.
+
+==============================================================================
+KESIMPULAN
+==============================================================================
+  TRAIN-VAL LEAKAGE  = 0 source leaves
+  TRAIN-TEST LEAKAGE = 0 source leaves
+  VAL-TEST LEAKAGE   = 0 source leaves
+
+  SOURCE-LEVEL SPLIT CLEAN.
+
+  Laporan CSV : D:\cnn_tobacco\cnn_tobacco\tobacco-leaf-disease-app\training-python\reports\source_leaf_split_audit.csv
+  Laporan TXT : D:\cnn_tobacco\cnn_tobacco\tobacco-leaf-disease-app\training-python\reports\source_leaf_overlap_report.txt
+
+  Dataset tidak diubah sama sekali oleh skrip ini.

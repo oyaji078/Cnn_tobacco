@@ -1,0 +1,153 @@
+classDiagram
+    direction LR
+
+    class FrontendSvelteKit {
+        +scanCamera()
+        +uploadImage()
+        +showPrediction()
+        +showHistory()
+        +showDiseaseGuide()
+    }
+
+    class Server {
+        -config Config
+        -store Store
+        -inference Service
+        -quality Analyzer
+        +Routes() Handler
+        +handlePredict()
+        +handleQualityCheck()
+        +handleHistory()
+        +handleFeedback()
+        +handleDiseases()
+    }
+
+    class QualityAnalyzer {
+        +Analyze(image) Result
+        +ValidateFormat(image) bool
+    }
+
+    class Preprocessing {
+        +DecodeImage(data) Image
+        +Resize224x224(image) []float32
+        +NormalizeRGB(image) []float32
+    }
+
+    class InferenceService {
+        -modelPath string
+        -modelVersion string
+        -classes []string
+        +Predict(input) Result
+        +Ready() bool
+        +ModelVersion() string
+    }
+
+    class InferenceResult {
+        +ClassName string
+        +Confidence float64
+        +Probability []float64
+    }
+
+    class Store {
+        -DB SQLite
+        +InsertPrediction(record) int64
+        +GetHistory(limit) []PredictionHistory
+        +GetDisease(className) DiseaseClass
+        +GetDiseases() []DiseaseClass
+        +InsertFeedback(input) int64
+        +GetAdminStats() AdminStats
+    }
+
+    class PredictionRecord {
+        +ImagePath string
+        +VisualizationPath string
+        +PredictedClass string
+        +ModelPrediction string
+        +Confidence float64
+        +ConfidenceLevel string
+        +ResultStatus string
+        +ProbabilitiesJSON string
+        +UncertaintyJSON string
+        +ModelVersion string
+    }
+
+    class PredictionHistory {
+        +ID int64
+        +ImagePath string
+        +VisualizationPath string
+        +PredictedClass string
+        +DisplayName string
+        +Confidence float64
+        +ConfidenceLevel string
+        +ModelVersion string
+        +CreatedAt string
+        +ResultStatus string
+        +Probabilities []float64
+        +Uncertainty JSON
+    }
+
+    class DiseaseClass {
+        +ID int64
+        +ClassName string
+        +DisplayName string
+        +ScientificName string
+        +SuperCategory string
+        +Description string
+        +Symptoms string
+        +Treatment string
+        +Recommendation string
+        +Medicines []Medicine
+    }
+
+    class Medicine {
+        +ID int64
+        +Name string
+        +ActiveIngredient string
+        +Category string
+        +Dosage string
+        +UsageNote string
+    }
+
+    class User {
+        +ID int64
+        +Name string
+        +Email string
+        +Role string
+    }
+
+    class Feedback {
+        +ID int64
+        +PredictionID int64
+        +CorrectLabel string
+        +UserNote string
+        +IsValidatedByExpert bool
+        +VerifiedByUserID int64
+        +CreatedAt string
+    }
+
+    class ModelVersion {
+        +ID int64
+        +ModelName string
+        +Version string
+        +Format string
+        +FilePath string
+        +Accuracy float64
+        +MacroF1 float64
+        +Status string
+    }
+
+    FrontendSvelteKit --> Server : REST API
+    Server --> QualityAnalyzer : validate quality
+    Server --> Preprocessing : prepare image
+    Server --> InferenceService : run ONNX inference
+    InferenceService --> InferenceResult : returns
+    Server --> Store : persist and query
+    Server --> DiseaseClass : compose response
+    Store --> PredictionRecord : saves
+    Store --> PredictionHistory : reads
+    PredictionHistory --> DiseaseClass : predicted class
+    DiseaseClass "1" o-- "0..*" Medicine : contains
+    PredictionHistory "1" --> "0..*" Feedback : receives
+    Feedback "0..*" --> "1" User : verified by
+    PredictionHistory --> ModelVersion : uses
+    InferenceService --> ModelVersion : loads

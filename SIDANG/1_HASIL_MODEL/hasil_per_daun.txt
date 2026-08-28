@@ -1,0 +1,24 @@
+Classification report level SOURCE LEAF (bukan per gambar)
+Model    : best_model.keras (snapshot_2)
+Agregasi : rata-rata vektor probability antar view, lalu argmax
+Total    : 120 daun dari 178 gambar
+Support dihitung dalam JUMLAH DAUN.
+
+              precision    recall  f1-score   support
+
+  brown_spot     0.9524    1.0000    0.9756        20
+         cmv     0.9412    0.8000    0.8649        20
+    frog_eye     0.9048    0.9500    0.9268        20
+     healthy     1.0000    1.0000    1.0000        20
+         tmv     0.9091    1.0000    0.9524        20
+    wildfire     0.8947    0.8500    0.8718        20
+
+    accuracy                         0.9333       120
+   macro avg     0.9337    0.9333    0.9319       120
+weighted avg     0.9337    0.9333    0.9319       120
+
+macro precision : 0.9337
+macro recall    : 0.9333
+macro F1        : 0.9319
+weighted F1     : 0.9319
+accuracy        : 0.933333 (112/120)

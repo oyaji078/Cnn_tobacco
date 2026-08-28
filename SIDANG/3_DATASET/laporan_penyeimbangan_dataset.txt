@@ -1,0 +1,88 @@
+==============================================================================
+LAPORAN PENYEIMBANGAN DATASET
+==============================================================================
+
+File dibaca dari sumber       : 1243
+Unit independen ditemukan     : 786
+Unit dikarantina konflik label: 2
+File dibuang (salinan/augment): 99
+File ditulis ke dataset baru  : 1140
+
+------------------------------------------------------------------------------
+1. UNIT PER KELAS PER SPLIT (1 unit = 1 daun / 1 gambar asli)
+------------------------------------------------------------------------------
+kelas           train      val     test    total
+brown_spot         73       15       20      108
+cmv                52       15       20       87
+frog_eye           85       15       20      120
+healthy           135       15       20      170
+tmv               130       15       20      165
+wildfire           99       15       20      134
+
+val dan test dibuat sama rata per kelas, sehingga macro F1 dan confusion
+matrix tidak dibobot diam-diam oleh kelas yang kebetulan punya lebih
+banyak foto.
+
+------------------------------------------------------------------------------
+2. FILE PER KELAS PER SPLIT
+------------------------------------------------------------------------------
+kelas           train      val     test    total
+brown_spot        107       22       29      158
+cmv                82       24       32      138
+frog_eye          120       21       29      170
+healthy           174       20       27      221
+tmv               182       20       28      230
+wildfire          165       25       33      223
+
+------------------------------------------------------------------------------
+3. CLASS WEIGHT UNTUK TRAIN
+------------------------------------------------------------------------------
+Data train sengaja TIDAK dipangkas agar tidak ada gambar sah yang dibuang.
+Ketimpangan yang tersisa ditangani lewat class weight, bukan penghapusan.
+
+kelas            file      bobot   index
+brown_spot        107     1.2928   0
+cmv                82     1.6870   1
+frog_eye          120     1.1528   2
+healthy           174     0.7950   3
+tmv               182     0.7601   4
+wildfire          165     0.8384   5
+
+Nilai siap pakai untuk Keras (class_weight=...):
+  {0: 1.2928, 1: 1.687, 2: 1.1528, 3: 0.795, 4: 0.7601, 5: 0.8384}
+
+------------------------------------------------------------------------------
+4. SEBARAN SUMBER PER SPLIT
+------------------------------------------------------------------------------
+split           TV3+TV6  kamera_hp       lain      lepak   roboflow
+train               256         60          8        238         12
+val                  43          9          1         36          1
+test                 57         13          2         46          2
+
+Tiap split dibuat mewakili semua sumber secara proporsional. Kalau test
+hanya diisi satu sumber, angkanya berhenti mewakili kondisi lapangan.
+
+------------------------------------------------------------------------------
+5. NORMALISASI WARNA SHADES-OF-GRAY
+------------------------------------------------------------------------------
+Semua gambar output dinormalisasi dengan parameter yang sama persis
+dengan backend-go/internal/preprocessing (Minkowski p=6).
+
+  gain ~1,0 (sudah normal sebelumnya, simpangan < 0,05) : 659 file
+  gain dikoreksi nyata (simpangan >= 0,05)              : 481 file
+
+------------------------------------------------------------------------------
+6. DIKARANTINA: LABEL BERTENTANGAN
+------------------------------------------------------------------------------
+Gambar yang sama muncul di lebih dari satu kelas. Labelnya tidak
+ditebak. File disalin ke _review/label_conflict/ dan TIDAK dipakai
+training sampai Anda menentukan kelas yang benar.
+
+  test/cmv/IMG_20260822_170348_414.jpg
+  test/tmv/Lepak_dataset (72).jpg
+  ----------------------------------------
+  test/cmv/Lepak_dataset (37).jpg
+  test/tmv/Lepak_dataset (75).jpg
+  ----------------------------------------
+
+==============================================================================

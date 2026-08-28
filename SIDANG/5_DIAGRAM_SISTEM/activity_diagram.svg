@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1480" viewBox="0 0 1400 1480">
+  <defs>
+    <style>
+      .title { font: 700 30px Arial, sans-serif; fill: #173b2b; }
+      .lane { font: 700 21px Arial, sans-serif; fill: #ffffff; }
+      .text { font: 600 18px Arial, sans-serif; fill: #163527; text-anchor: middle; }
+      .small { font: 500 15px Arial, sans-serif; fill: #163527; text-anchor: middle; }
+      .note { font: 500 14px Arial, sans-serif; fill: #466155; text-anchor: middle; }
+      .box-user { fill: #e8f3ed; stroke: #28734f; stroke-width: 2.5; }
+      .box-system { fill: #eff6e8; stroke: #648d32; stroke-width: 2.5; }
+      .decision { fill: #fff4d8; stroke: #bd7b18; stroke-width: 2.5; }
+      .start { fill: #28734f; stroke: #1d553a; stroke-width: 2.5; }
+      .end { fill: #173b2b; stroke: #102b20; stroke-width: 2.5; }
+      .line { stroke: #294d3a; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .return { stroke: #a06412; stroke-width: 2.5; fill: none; stroke-dasharray: 8 6; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#294d3a" />
+    </marker>
+  </defs>
+
+  <rect width="1400" height="1480" fill="#ffffff"/>
+  <text x="700" y="48" class="title" text-anchor="middle">Activity Diagram Sistem Klasifikasi Penyakit Daun Tembakau</text>
+  <text x="700" y="76" class="note">Alur identifikasi melalui kamera atau unggah citra pada aplikasi berbasis web</text>
+
+  <rect x="70" y="105" width="520" height="1310" rx="8" fill="#f8fcf9" stroke="#28734f" stroke-width="2"/>
+  <rect x="590" y="105" width="740" height="1310" rx="8" fill="#fbfdf8" stroke="#648d32" stroke-width="2"/>
+  <rect x="70" y="105" width="520" height="52" rx="8" fill="#28734f"/>
+  <rect x="590" y="105" width="740" height="52" rx="8" fill="#648d32"/>
+  <text x="330" y="138" class="lane" text-anchor="middle">Pengguna</text>
+  <text x="960" y="138" class="lane" text-anchor="middle">Sistem</text>
+
+  <circle cx="330" cy="205" r="23" class="start"/>
+  <text x="330" y="240" class="small">Mulai</text>
+  <path d="M330 228 V275" class="line"/>
+  <rect x="180" y="275" width="300" height="65" rx="12" class="box-user"/>
+  <text x="330" y="304" class="text">Membuka aplikasi</text><text x="330" y="327" class="text">TobacClassify</text>
+  <path d="M330 340 V385" class="line"/>
+  <rect x="180" y="385" width="300" height="65" rx="12" class="box-user"/>
+  <text x="330" y="414" class="text">Memilih Scan Kamera</text><text x="330" y="437" class="text">atau Unggah Gambar</text>
+  <path d="M480 417 H690" class="line"/>
+
+  <rect x="690" y="385" width="390" height="65" rx="12" class="box-system"/>
+  <text x="885" y="414" class="text">Menerima citra dan memvalidasi</text><text x="885" y="437" class="small">format: JPG, JPEG, PNG, atau WEBP</text>
+  <path d="M885 450 V490" class="line"/>
+  <polygon points="885,490 990,550 885,610 780,550" class="decision"/>
+  <text x="885" y="545" class="text">Citra valid?</text>
+  <text x="1005" y="530" class="small">Tidak</text>
+  <path d="M990 550 H1210 V417 H1080" class="return"/>
+  <rect x="1090" y="385" width="205" height="65" rx="12" class="box-system"/>
+  <text x="1192" y="414" class="small">Menampilkan pesan</text><text x="1192" y="436" class="small">kesalahan</text>
+
+  <text x="905" y="638" class="small">Ya</text>
+  <path d="M885 610 V660" class="line"/>
+  <rect x="690" y="660" width="390" height="74" rx="12" class="box-system"/>
+  <text x="885" y="690" class="text">Preprocessing citra</text><text x="885" y="714" class="small">RGB, normalisasi warna, dan ukuran 224 × 224 piksel</text>
+  <path d="M885 734 V780" class="line"/>
+  <rect x="690" y="780" width="390" height="75" rx="12" class="box-system"/>
+  <text x="885" y="810" class="text">Inferensi model ONNX</text><text x="885" y="834" class="small">EfficientNetV2B0 melalui ONNX Runtime</text>
+  <path d="M885 855 V900" class="line"/>
+  <rect x="690" y="900" width="390" height="75" rx="12" class="box-system"/>
+  <text x="885" y="930" class="text">Menentukan kelas dan confidence</text><text x="885" y="954" class="small">Brown Spot, CMV, Frog Eye, Healthy, TMV, Wildfire</text>
+  <path d="M885 975 V1020" class="line"/>
+  <rect x="690" y="1020" width="390" height="75" rx="12" class="box-system"/>
+  <text x="885" y="1050" class="text">Menyimpan riwayat prediksi</text><text x="885" y="1074" class="small">pada basis data SQLite</text>
+  <path d="M690 1057 H480" class="line"/>
+
+  <rect x="180" y="1020" width="300" height="75" rx="12" class="box-user"/>
+  <text x="330" y="1050" class="text">Melihat hasil klasifikasi</text><text x="330" y="1074" class="small">kelas, confidence, gejala, dan penanganan awal</text>
+  <path d="M330 1095 V1142" class="line"/>
+  <polygon points="330,1142 435,1200 330,1258 225,1200" class="decision"/>
+  <text x="330" y="1195" class="text">Analisis lagi?</text>
+  <text x="205" y="1184" class="small">Ya</text>
+  <path d="M225 1200 H120 V417 H180" class="return"/>
+  <text x="355" y="1285" class="small">Tidak</text>
+  <path d="M330 1258 V1310" class="line"/>
+  <circle cx="330" cy="1350" r="24" class="end"/>
+  <circle cx="330" cy="1350" r="15" fill="#ffffff"/>
+  <text x="330" y="1390" class="small">Selesai</text>
+
+  <rect x="680" y="1190" width="430" height="125" rx="12" fill="#f7faf7" stroke="#9eb6a4" stroke-width="1.5"/>
+  <text x="895" y="1220" class="text">Keluaran Sistem</text>
+  <text x="895" y="1250" class="small">Hasil prediksi, confidence level, deskripsi,</text>
+  <text x="895" y="1274" class="small">gejala, rekomendasi penanganan, dan heatmap indikatif.</text>
+  <text x="895" y="1300" class="note">Heatmap bukan segmentasi lesi yang presisi.</text>
+</svg>

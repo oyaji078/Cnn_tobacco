@@ -1,0 +1,40 @@
+# Python environments and caches
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+
+# JavaScript dependencies and build output
+**/node_modules/
+**/.svelte-kit/
+**/dist/
+**/build/
+
+# Datasets and generated training data
+**/Dataset_citra1/
+**/Dataset_citra1_balanced/
+**/TPDD_Honglin_CLS/
+**/data/backups/
+**/data/uploads/
+**/storage/
+*.zip
+*.rar
+
+# Generated models, reports, and training artifacts
+**/models/
+**/models_16class_backup/
+**/models_BACKUP_*/
+*.keras
+*.onnx
+*.h5
+*.pt
+
+# Runtime binaries
+**/runtime/*.dll
+**/*.exe
+
+# Local environment and editor files
+.env
+**/.env.local
+.DS_Store
+.vscode/

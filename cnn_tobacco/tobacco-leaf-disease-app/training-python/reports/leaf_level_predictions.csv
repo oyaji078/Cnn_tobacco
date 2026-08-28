@@ -1,0 +1,121 @@
+source_id,true_class,predicted_class,confidence,correct,num_views,view_filenames,view_predictions,view_confidences,majority_vote_class,majority_vote_correct,majority_vote_note,prob_brown_spot,prob_cmv,prob_frog_eye,prob_healthy,prob_tmv,prob_wildfire
+IMG20210719155120,tmv,tmv,0.946108,True,2,TV3_7_IMG20210719155120.jpg|TV6_11_IMG20210719155120.jpg,tmv|tmv,0.992753|0.899462,tmv,True,mayoritas,0.007992,0.002835,0.003038,0.035993,0.946108,0.004034
+IMG_0035,wildfire,wildfire,0.496684,True,2,TV3_1_IMG_0035.jpg|TV6_5_IMG_0035.jpg,brown_spot|wildfire,0.777403|0.789350,wildfire,True,seri -> confidence tertinggi,0.430308,0.002116,0.000414,0.018341,0.052138,0.496684
+IMG_0068,wildfire,wildfire,0.580494,True,2,TV3_1_IMG_0068.jpg|TV6_3_IMG_0068.jpg,brown_spot|wildfire,0.568205|0.854209,wildfire,True,seri -> confidence tertinggi,0.343093,0.003707,0.062245,0.002372,0.008089,0.580494
+IMG_0148,cmv,frog_eye,0.452309,False,2,TV3_8_IMG_0148.jpg|TV6_12_IMG_0148.jpg,frog_eye|cmv,0.665373|0.671349,cmv,True,seri -> confidence tertinggi,0.198718,0.336614,0.452309,0.006376,0.002257,0.003725
+IMG_0169,cmv,cmv,0.653972,True,2,TV3_8_IMG_0169.jpg|TV6_12_IMG_0169.jpg,wildfire|cmv,0.495498|0.860360,cmv,True,seri -> confidence tertinggi,0.052049,0.653972,0.003229,0.000910,0.014142,0.275697
+IMG_0210,frog_eye,frog_eye,0.995043,True,2,TV3_3_IMG_0210.jpg|TV6_7_IMG_0210.jpg,frog_eye|frog_eye,0.997172|0.992914,frog_eye,True,mayoritas,0.000266,0.000479,0.995043,0.000194,0.002754,0.001265
+IMG_0349,healthy,healthy,0.984622,True,2,TV3_16_IMG_0349.jpg|TV6_20_IMG_0349.jpg,healthy|healthy,0.998069|0.971176,healthy,True,mayoritas,0.000805,0.000837,0.009437,0.984622,0.004110,0.000188
+IMG_0368,wildfire,wildfire,0.996263,True,2,TV3_1_IMG_0368.jpg|TV6_5_IMG_0368.jpg,wildfire|wildfire,0.998593|0.993933,wildfire,True,mayoritas,0.000297,0.003056,0.000006,0.000072,0.000307,0.996263
+IMG_0381,healthy,healthy,0.979583,True,2,TV3_16_IMG_0381.jpg|TV6_20_IMG_0381.jpg,healthy|healthy,0.996552|0.962614,healthy,True,mayoritas,0.001338,0.000871,0.000347,0.979583,0.017342,0.000519
+IMG_0415,healthy,healthy,0.600445,True,2,TV3_16_IMG_0415.jpg|TV6_20_IMG_0415.jpg,healthy|healthy,0.599554|0.601336,healthy,True,mayoritas,0.020271,0.120901,0.158076,0.600445,0.055907,0.044399
+IMG_0429,cmv,cmv,0.665655,True,2,TV3_8_IMG_0429.jpg|TV6_12_IMG_0429.jpg,cmv|cmv,0.387600|0.943709,cmv,True,mayoritas,0.049714,0.665655,0.007376,0.157961,0.010380,0.108915
+IMG_0621,frog_eye,frog_eye,0.993845,True,2,TV3_3_IMG_0621.jpg|TV6_7_IMG_0621.jpg,frog_eye|frog_eye,0.995019|0.992672,frog_eye,True,mayoritas,0.000583,0.000079,0.993845,0.000209,0.001940,0.003344
+IMG_0666,brown_spot,brown_spot,0.997065,True,2,TV3_2_IMG_0666.jpg|TV6_6_IMG_0666.jpg,brown_spot|brown_spot,0.997211|0.996918,brown_spot,True,mayoritas,0.997065,0.000994,0.000337,0.000956,0.000262,0.000387
+IMG_0760,healthy,healthy,0.965139,True,2,TV3_16_IMG_0760.jpg|TV6_20_IMG_0760.jpg,healthy|healthy,0.998509|0.931769,healthy,True,mayoritas,0.003857,0.000331,0.022139,0.965139,0.003343,0.005192
+IMG_0879,brown_spot,brown_spot,0.985495,True,2,TV3_2_IMG_0879.jpg|TV6_6_IMG_0879.jpg,brown_spot|brown_spot,0.981241|0.989749,brown_spot,True,mayoritas,0.985495,0.002511,0.000755,0.003813,0.001271,0.006155
+IMG_0960,brown_spot,brown_spot,0.991531,True,2,TV3_2_IMG_0960.jpg|TV6_6_IMG_0960.jpg,brown_spot|brown_spot,0.990401|0.992660,brown_spot,True,mayoritas,0.991531,0.002667,0.002196,0.001513,0.002011,0.000082
+IMG_1062,brown_spot,brown_spot,0.997450,True,2,TV3_2_IMG_1062.jpg|TV6_6_IMG_1062.jpg,brown_spot|brown_spot,0.998509|0.996392,brown_spot,True,mayoritas,0.997450,0.000098,0.000608,0.001019,0.000763,0.000062
+IMG_1141,cmv,cmv,0.916131,True,2,TV3_8_IMG_1141.jpg|TV6_12_IMG_1141.jpg,cmv|cmv,0.855909|0.976352,cmv,True,mayoritas,0.006203,0.916131,0.006903,0.002367,0.024061,0.044335
+IMG_1153,cmv,wildfire,0.472159,False,2,TV3_8_IMG_1153.jpg|TV6_12_IMG_1153.jpg,wildfire|cmv,0.491391|0.519546,cmv,True,seri -> confidence tertinggi,0.140916,0.291534,0.039546,0.045901,0.009944,0.472159
+IMG_1250,healthy,healthy,0.950761,True,2,TV3_16_IMG_1250.jpg|TV6_20_IMG_1250.jpg,healthy|healthy,0.918037|0.983485,healthy,True,mayoritas,0.002909,0.010176,0.001693,0.950761,0.033089,0.001372
+IMG_1393,frog_eye,frog_eye,0.995167,True,2,TV3_3_IMG_1393.jpg|TV6_7_IMG_1393.jpg,frog_eye|frog_eye,0.996447|0.993887,frog_eye,True,mayoritas,0.000365,0.000150,0.995167,0.000211,0.002443,0.001663
+IMG_1395,brown_spot,brown_spot,0.995357,True,2,TV3_2_IMG_1395.jpg|TV6_6_IMG_1395.jpg,brown_spot|brown_spot,0.998442|0.992273,brown_spot,True,mayoritas,0.995357,0.000252,0.002179,0.001115,0.000747,0.000350
+IMG_1453,healthy,healthy,0.718566,True,2,TV3_16_IMG_1453.jpg|TV6_20_IMG_1453.jpg,healthy|healthy,0.653201|0.783931,healthy,True,mayoritas,0.006117,0.042035,0.070444,0.718566,0.100608,0.062230
+IMG_1500,brown_spot,brown_spot,0.986347,True,2,TV3_2_IMG_1500.jpg|TV6_6_IMG_1500.jpg,brown_spot|brown_spot,0.983725|0.988969,brown_spot,True,mayoritas,0.986347,0.005975,0.002311,0.003702,0.001101,0.000563
+IMG_1541,brown_spot,brown_spot,0.968438,True,2,TV3_2_IMG_1541.jpg|TV6_6_IMG_1541.jpg,brown_spot|brown_spot,0.979467|0.957409,brown_spot,True,mayoritas,0.968438,0.004818,0.003303,0.015033,0.001505,0.006903
+IMG_1662,frog_eye,frog_eye,0.681754,True,2,TV3_3_IMG_1662.jpg|TV6_7_IMG_1662.jpg,frog_eye|frog_eye,0.472933|0.890575,frog_eye,True,mayoritas,0.155307,0.021796,0.681754,0.119711,0.018183,0.003250
+IMG_1731,frog_eye,frog_eye,0.896129,True,2,TV3_3_IMG_1731.jpg|TV6_7_IMG_1731.jpg,frog_eye|frog_eye,0.795802|0.996457,frog_eye,True,mayoritas,0.053788,0.039483,0.896129,0.001864,0.005174,0.003561
+IMG_1817,brown_spot,brown_spot,0.998327,True,2,TV3_2_IMG_1817.jpg|TV6_6_IMG_1817.jpg,brown_spot|brown_spot,0.999117|0.997536,brown_spot,True,mayoritas,0.998327,0.000172,0.000127,0.001168,0.000153,0.000053
+IMG_2258,wildfire,wildfire,0.784423,True,2,TV3_1_IMG_2258.jpg|TV6_2_IMG_2258.jpg,wildfire|wildfire,0.970891|0.597955,wildfire,True,mayoritas,0.000267,0.170538,0.000171,0.004861,0.039739,0.784423
+IMG_6508,tmv,tmv,0.536211,True,2,TV3_7_IMG_6508.jpg|TV6_11_IMG_6508.jpg,tmv|frog_eye,0.891863|0.702213,tmv,True,seri -> confidence tertinggi,0.002312,0.055789,0.360956,0.000953,0.536211,0.043779
+IMG_6518,tmv,tmv,0.989464,True,2,TV3_7_IMG_6518.jpg|TV6_11_IMG_6518.jpg,tmv|tmv,0.993270|0.985657,tmv,True,mayoritas,0.001221,0.001331,0.000454,0.006864,0.989464,0.000667
+IMG_6952,tmv,tmv,0.989844,True,2,TV3_7_IMG_6952.jpg|TV6_11_IMG_6952.jpg,tmv|tmv,0.989488|0.990199,tmv,True,mayoritas,0.000441,0.002349,0.001024,0.000983,0.989844,0.005360
+IMG_7044,tmv,tmv,0.980143,True,2,TV3_7_IMG_7044.jpg|TV6_11_IMG_7044.jpg,tmv|tmv,0.990830|0.969455,tmv,True,mayoritas,0.002005,0.005714,0.004903,0.005869,0.980143,0.001367
+IMG_7094,tmv,tmv,0.993431,True,2,TV3_7_IMG_7094.jpg|TV6_11_IMG_7094.jpg,tmv|tmv,0.996999|0.989863,tmv,True,mayoritas,0.000384,0.003455,0.001792,0.000308,0.993431,0.000629
+IMG_7323,tmv,tmv,0.866571,True,2,TV3_7_IMG_7323.jpg|TV6_11_IMG_7323.jpg,tmv|tmv,0.808459|0.924683,tmv,True,mayoritas,0.005380,0.055508,0.031509,0.002979,0.866571,0.038053
+IMG_8116,frog_eye,frog_eye,0.954414,True,2,TV3_3_IMG_8116.jpg|TV6_7_IMG_8116.jpg,frog_eye|frog_eye,0.916006|0.992823,frog_eye,True,mayoritas,0.004256,0.000303,0.954414,0.001388,0.003535,0.036104
+IMG_8207,wildfire,wildfire,0.844616,True,2,TV3_1_IMG_8207.jpg|TV6_2_IMG_8207.jpg,wildfire|wildfire,0.941155|0.748077,wildfire,True,mayoritas,0.009843,0.002094,0.095851,0.026563,0.021032,0.844616
+IMG_8271,cmv,cmv,0.948571,True,2,TV3_8_IMG_8271.jpg|TV6_12_IMG_8271.jpg,cmv|cmv,0.897852|0.999289,cmv,True,mayoritas,0.009028,0.948571,0.015933,0.017589,0.008265,0.000614
+IMG_8285,frog_eye,frog_eye,0.996034,True,2,TV3_3_IMG_8285.jpg|TV6_7_IMG_8285.jpg,frog_eye|frog_eye,0.993815|0.998253,frog_eye,True,mayoritas,0.001386,0.000087,0.996034,0.000732,0.000310,0.001451
+IMG_8294,cmv,cmv,0.971635,True,2,TV3_8_IMG_8294.jpg|TV6_12_IMG_8294.jpg,cmv|cmv,0.964787|0.978482,cmv,True,mayoritas,0.004270,0.971635,0.015292,0.002512,0.005707,0.000586
+IMG_8391,frog_eye,frog_eye,0.846961,True,2,TV3_3_IMG_8391.jpg|TV6_7_IMG_8391.jpg,frog_eye|frog_eye,0.746800|0.947123,frog_eye,True,mayoritas,0.102403,0.003315,0.846961,0.002168,0.003438,0.041715
+IMG_8551,brown_spot,brown_spot,0.986560,True,2,TV3_2_IMG_8551.jpg|TV6_6_IMG_8551.jpg,brown_spot|brown_spot,0.989751|0.983370,brown_spot,True,mayoritas,0.986560,0.002040,0.000972,0.004068,0.004724,0.001635
+IMG_8637,cmv,cmv,0.956139,True,2,TV3_8_IMG_8637.jpg|TV6_12_IMG_8637.jpg,cmv|cmv,0.971000|0.941279,cmv,True,mayoritas,0.003292,0.956139,0.002606,0.035490,0.001476,0.000996
+IMG_8817,wildfire,wildfire,0.999630,True,2,TV3_1_IMG_8817.jpg|TV6_4_IMG_8817.jpg,wildfire|wildfire,0.999868|0.999391,wildfire,True,mayoritas,0.000018,0.000009,0.000112,0.000017,0.000214,0.999630
+IMG_8822,wildfire,wildfire,0.963014,True,2,TV3_1_IMG_8822.jpg|TV6_4_IMG_8822.jpg,wildfire|wildfire,0.953344|0.972683,wildfire,True,mayoritas,0.000622,0.005290,0.012682,0.000569,0.017824,0.963014
+IMG_8887,cmv,cmv,0.896748,True,2,TV3_8_IMG_8887.jpg|TV6_12_IMG_8887.jpg,cmv|cmv,0.941417|0.852079,cmv,True,mayoritas,0.002459,0.896748,0.005662,0.016389,0.005876,0.072868
+IMG_9037,tmv,tmv,0.984873,True,2,TV3_7_IMG_9037.jpg|TV6_11_IMG_9037.jpg,tmv|tmv,0.985548|0.984198,tmv,True,mayoritas,0.001850,0.000851,0.007635,0.004283,0.984873,0.000508
+IMG_9078,cmv,cmv,0.640584,True,2,TV3_8_IMG_9078.jpg|TV6_12_IMG_9078.jpg,cmv|cmv,0.397887|0.883281,cmv,True,mayoritas,0.191034,0.640584,0.139137,0.019048,0.008773,0.001424
+IMG_9135,cmv,cmv,0.891409,True,2,TV3_8_IMG_9135.jpg|TV6_12_IMG_9135.jpg,cmv|cmv,0.846010|0.936808,cmv,True,mayoritas,0.003540,0.891409,0.011985,0.018217,0.071561,0.003289
+IMG_9144,cmv,wildfire,0.457567,False,2,TV3_8_IMG_9144.jpg|TV6_12_IMG_9144.jpg,wildfire|wildfire,0.506173|0.408961,wildfire,False,mayoritas,0.006436,0.150067,0.016951,0.348748,0.020230,0.457567
+IMG_9280,frog_eye,frog_eye,0.991038,True,2,TV3_3_IMG_9280.jpg|TV6_7_IMG_9280.jpg,frog_eye|frog_eye,0.990827|0.991249,frog_eye,True,mayoritas,0.000745,0.001122,0.991038,0.001143,0.003044,0.002909
+IMG_9370,wildfire,wildfire,0.979717,True,2,TV3_1_IMG_9370.jpg|TV6_2_IMG_9370.jpg,wildfire|wildfire,0.994173|0.965261,wildfire,True,mayoritas,0.004847,0.000969,0.003863,0.003609,0.006995,0.979717
+IMG_9428,wildfire,wildfire,0.988677,True,2,TV3_1_IMG_9428.jpg|TV6_1_IMG_9428.jpg,wildfire|wildfire,0.983241|0.994113,wildfire,True,mayoritas,0.001637,0.000498,0.006741,0.000656,0.001790,0.988677
+IMG_9440,wildfire,wildfire,0.653356,True,2,TV3_1_IMG_9440.jpg|TV6_2_IMG_9440.jpg,tmv|wildfire,0.498353|0.915732,wildfire,True,seri -> confidence tertinggi,0.017290,0.011941,0.015583,0.027200,0.274630,0.653356
+IMG_9451,wildfire,wildfire,0.997510,True,2,TV3_1_IMG_9451.jpg|TV6_2_IMG_9451.jpg,wildfire|wildfire,0.997380|0.997640,wildfire,True,mayoritas,0.000089,0.000251,0.001001,0.000331,0.000818,0.997510
+IMG_9455,wildfire,brown_spot,0.409946,False,2,TV3_1_IMG_9455.jpg|TV6_1_IMG_9455.jpg,wildfire|brown_spot,0.664108|0.664752,brown_spot,False,seri -> confidence tertinggi,0.409946,0.064995,0.062602,0.023250,0.038354,0.400853
+IMG_9493,wildfire,wildfire,0.781839,True,2,TV3_1_IMG_9493.jpg|TV6_2_IMG_9493.jpg,wildfire|wildfire,0.712459|0.851219,wildfire,True,mayoritas,0.004359,0.017819,0.156339,0.016765,0.022878,0.781839
+unit_665,brown_spot,brown_spot,0.991178,True,1,Lepak_dataset (9).jpg,brown_spot,0.991178,brown_spot,True,mayoritas,0.991178,0.000185,0.001190,0.002341,0.004469,0.000637
+unit_666,brown_spot,brown_spot,0.908257,True,1,IMG_20260822_162619_001.jpg,brown_spot,0.908257,brown_spot,True,mayoritas,0.908257,0.000332,0.000111,0.000580,0.008848,0.081873
+unit_668,brown_spot,brown_spot,0.998608,True,1,arth_solanki_extra__453f5905262db2ed.jpg,brown_spot,0.998608,brown_spot,True,mayoritas,0.998608,0.000083,0.000420,0.000141,0.000608,0.000140
+unit_669,brown_spot,brown_spot,0.990411,True,1,IMG_20260822_141433_147.jpg,brown_spot,0.990411,brown_spot,True,mayoritas,0.990411,0.000138,0.001052,0.005458,0.002102,0.000840
+unit_670,brown_spot,brown_spot,0.919483,True,1,IMG_20260822_141939_065.jpg,brown_spot,0.919483,brown_spot,True,mayoritas,0.919483,0.001062,0.000532,0.078426,0.000335,0.000163
+unit_673,brown_spot,brown_spot,0.992569,True,1,IMG_20260822_141822_282.jpg,brown_spot,0.992569,brown_spot,True,mayoritas,0.992569,0.001184,0.003993,0.000665,0.001495,0.000094
+unit_675,brown_spot,brown_spot,0.964112,True,1,Lepak_dataset (4).jpg,brown_spot,0.964112,brown_spot,True,mayoritas,0.964112,0.008187,0.011478,0.009327,0.005613,0.001283
+unit_678,brown_spot,brown_spot,0.869768,True,1,IMG_20260822_162211_904.jpg,brown_spot,0.869768,brown_spot,True,mayoritas,0.869768,0.002668,0.003173,0.121038,0.001124,0.002229
+unit_681,brown_spot,brown_spot,0.995210,True,1,IMG_20260822_164005_363.jpg,brown_spot,0.995210,brown_spot,True,mayoritas,0.995210,0.000467,0.000015,0.002645,0.000166,0.001498
+unit_683,brown_spot,brown_spot,0.993616,True,1,Lepak_dataset (5).jpg,brown_spot,0.993616,brown_spot,True,mayoritas,0.993616,0.000595,0.000795,0.002397,0.000740,0.001857
+unit_684,brown_spot,brown_spot,0.996188,True,1,IMG_20260822_161307_703.jpg,brown_spot,0.996188,brown_spot,True,mayoritas,0.996188,0.000664,0.000072,0.001303,0.000594,0.001179
+unit_685,cmv,cmv,0.916199,True,1,Lepak_dataset (7).jpg,cmv,0.916199,cmv,True,mayoritas,0.031216,0.916199,0.003645,0.002041,0.046818,0.000082
+unit_687,cmv,tmv,0.936341,False,1,Lepak_dataset (28).jpg,tmv,0.936341,tmv,False,mayoritas,0.004979,0.058026,0.000402,0.000164,0.936341,0.000088
+unit_688,cmv,cmv,0.938463,True,1,Lepak_dataset (31).jpg,cmv,0.938463,cmv,True,mayoritas,0.004818,0.938463,0.002806,0.031332,0.020618,0.001963
+unit_693,cmv,cmv,0.465762,True,1,Lepak_dataset (5).jpg,cmv,0.465762,cmv,True,mayoritas,0.137281,0.465762,0.003450,0.343293,0.032869,0.017345
+unit_695,cmv,cmv,0.648018,True,1,Lepak_dataset (2).jpg,cmv,0.648018,cmv,True,mayoritas,0.001061,0.648018,0.009877,0.008411,0.316609,0.016024
+unit_696,cmv,cmv,0.962141,True,1,Lepak_dataset (22).jpg,cmv,0.962141,cmv,True,mayoritas,0.000575,0.962141,0.003424,0.027129,0.005573,0.001158
+unit_697,cmv,cmv,0.862650,True,1,Lepak_dataset (3).jpg,cmv,0.862650,cmv,True,mayoritas,0.002778,0.862650,0.024439,0.096709,0.009972,0.003452
+unit_701,cmv,cmv,0.997919,True,1,Lepak_dataset (30).jpg,cmv,0.997919,cmv,True,mayoritas,0.001028,0.997919,0.000089,0.000422,0.000108,0.000434
+unit_710,frog_eye,frog_eye,0.998998,True,1,Lepak_dataset (61).jpg,frog_eye,0.998998,frog_eye,True,mayoritas,0.000016,0.000144,0.998998,0.000096,0.000522,0.000224
+unit_712,frog_eye,frog_eye,0.370224,True,1,Lepak_dataset (52).jpg,frog_eye,0.370224,frog_eye,True,mayoritas,0.225493,0.317376,0.370224,0.029415,0.054339,0.003153
+unit_713,frog_eye,frog_eye,0.998900,True,1,Lepak_dataset (47).jpg,frog_eye,0.998900,frog_eye,True,mayoritas,0.000017,0.000427,0.998900,0.000444,0.000075,0.000138
+unit_714,frog_eye,frog_eye,0.931110,True,1,Lepak_dataset (42).jpg,frog_eye,0.931110,frog_eye,True,mayoritas,0.000947,0.000188,0.931110,0.065054,0.000530,0.002171
+unit_715,frog_eye,frog_eye,0.894416,True,1,Lepak_dataset (12).jpg,frog_eye,0.894416,frog_eye,True,mayoritas,0.063142,0.001171,0.894416,0.004819,0.027480,0.008972
+unit_716,frog_eye,frog_eye,0.492398,True,1,Lepak_dataset (11).jpg,frog_eye,0.492398,frog_eye,True,mayoritas,0.010883,0.020779,0.492398,0.003839,0.023142,0.448958
+unit_718,frog_eye,cmv,0.583430,False,1,Lepak_dataset (60).jpg,cmv,0.583430,cmv,False,mayoritas,0.006799,0.583430,0.255582,0.085780,0.036046,0.032364
+unit_720,frog_eye,frog_eye,0.980111,True,1,Lepak_dataset (35).jpg,frog_eye,0.980111,frog_eye,True,mayoritas,0.000425,0.000065,0.980111,0.013056,0.000049,0.006294
+unit_721,frog_eye,frog_eye,0.830838,True,1,Lepak_dataset (59).jpg,frog_eye,0.830838,frog_eye,True,mayoritas,0.003350,0.005819,0.830838,0.002768,0.002166,0.155060
+unit_722,frog_eye,frog_eye,0.743112,True,1,Zachariah-Hansen2_jpg.rf.65f1cdee598381ec1a80f5b37091ff47.jpg,frog_eye,0.743112,frog_eye,True,mayoritas,0.232477,0.002679,0.743112,0.004166,0.002119,0.015446
+unit_723,frog_eye,frog_eye,0.995261,True,1,Lepak_dataset (62).jpg,frog_eye,0.995261,frog_eye,True,mayoritas,0.000431,0.003336,0.995261,0.000634,0.000197,0.000141
+unit_725,healthy,healthy,0.984180,True,1,Lepak_dataset (23).jpg,healthy,0.984180,healthy,True,mayoritas,0.002152,0.008205,0.002437,0.984180,0.002979,0.000047
+unit_726,healthy,healthy,0.992035,True,1,Lepak_dataset (28).jpg,healthy,0.992035,healthy,True,mayoritas,0.000655,0.000450,0.006016,0.992035,0.000542,0.000301
+unit_727,healthy,healthy,0.959527,True,1,IMG_20260822_142404_324.jpg,healthy,0.959527,healthy,True,mayoritas,0.000470,0.002679,0.035392,0.959527,0.001509,0.000423
+unit_728,healthy,healthy,0.987614,True,1,Lepak_dataset (8).jpg,healthy,0.987614,healthy,True,mayoritas,0.000622,0.000245,0.005253,0.987614,0.005859,0.000408
+unit_729,healthy,healthy,0.743373,True,2,healthy-30-_jpg.rf.0c1da22e6008f07137fe748fdb639f9c.jpg|healthy-32-_jpeg_jpg.rf.16cc3578149da4eaa1aa2e747e2ac9f7.jpg,healthy|healthy,0.945254|0.541491,healthy,True,mayoritas,0.011897,0.005350,0.203987,0.743373,0.022049,0.013345
+unit_730,healthy,healthy,0.997498,True,1,Lepak_dataset (27).jpg,healthy,0.997498,healthy,True,mayoritas,0.000418,0.000491,0.000688,0.997498,0.000641,0.000265
+unit_731,healthy,healthy,0.912438,True,1,IMG_20260822_142500_388.jpg,healthy,0.912438,healthy,True,mayoritas,0.027928,0.004944,0.006975,0.912438,0.046148,0.001567
+unit_734,healthy,healthy,0.998585,True,1,Lepak_dataset (66).jpg,healthy,0.998585,healthy,True,mayoritas,0.000123,0.000014,0.000031,0.998585,0.001153,0.000093
+unit_738,healthy,healthy,0.951954,True,1,Lepak_dataset (4).jpg,healthy,0.951954,healthy,True,mayoritas,0.005365,0.036733,0.004078,0.951954,0.001196,0.000674
+unit_739,healthy,healthy,0.975105,True,1,Lepak_dataset (61).jpg,healthy,0.975105,healthy,True,mayoritas,0.000254,0.000005,0.000141,0.975105,0.024174,0.000321
+unit_740,healthy,healthy,0.997047,True,1,Lepak_dataset (37).jpg,healthy,0.997047,healthy,True,mayoritas,0.000882,0.000106,0.001345,0.997047,0.000578,0.000044
+unit_742,healthy,healthy,0.982381,True,1,Lepak_dataset (70).jpg,healthy,0.982381,healthy,True,mayoritas,0.000712,0.000183,0.015293,0.982381,0.001284,0.000147
+unit_743,healthy,healthy,0.938770,True,1,IMG_20260822_142434_875.jpg,healthy,0.938770,healthy,True,mayoritas,0.007320,0.001524,0.027222,0.938770,0.024965,0.000199
+unit_744,healthy,healthy,0.996442,True,1,Lepak_dataset (5).jpg,healthy,0.996442,healthy,True,mayoritas,0.001876,0.000060,0.000285,0.996442,0.000947,0.000390
+unit_745,tmv,tmv,0.981471,True,1,Lepak_dataset (38).jpg,tmv,0.981471,tmv,True,mayoritas,0.008713,0.000740,0.000272,0.001247,0.981471,0.007558
+unit_746,tmv,tmv,0.955218,True,1,Lepak_dataset (5).jpg,tmv,0.955218,tmv,True,mayoritas,0.004642,0.028627,0.000512,0.004785,0.955218,0.006217
+unit_748,tmv,tmv,0.989577,True,1,Lepak_dataset (94).jpg,tmv,0.989577,tmv,True,mayoritas,0.001214,0.000252,0.000113,0.008599,0.989577,0.000245
+unit_749,tmv,tmv,0.994293,True,1,Lepak_dataset (45).jpg,tmv,0.994293,tmv,True,mayoritas,0.000054,0.005343,0.000035,0.000048,0.994293,0.000227
+unit_752,tmv,tmv,0.999507,True,1,Lepak_dataset (32).jpg,tmv,0.999507,tmv,True,mayoritas,0.000124,0.000130,0.000011,0.000139,0.999507,0.000089
+unit_753,tmv,tmv,0.994415,True,1,Lepak_dataset (12).jpg,tmv,0.994415,tmv,True,mayoritas,0.000450,0.002047,0.000100,0.002173,0.994415,0.000815
+unit_754,tmv,tmv,0.769542,True,1,Lepak_dataset (76).jpg,tmv,0.769542,tmv,True,mayoritas,0.001914,0.016683,0.030088,0.003432,0.769542,0.178341
+unit_758,tmv,tmv,0.987669,True,1,Lepak_dataset (40).jpg,tmv,0.987669,tmv,True,mayoritas,0.000694,0.011361,0.000096,0.000023,0.987669,0.000158
+unit_759,tmv,tmv,0.877801,True,1,Lepak_dataset (37).jpg,tmv,0.877801,tmv,True,mayoritas,0.004510,0.110053,0.001492,0.001451,0.877801,0.004693
+unit_760,tmv,tmv,0.634789,True,1,Lepak_dataset (88).jpg,tmv,0.634789,tmv,True,mayoritas,0.009254,0.242815,0.025479,0.005480,0.634789,0.082183
+unit_763,tmv,tmv,0.994622,True,1,Lepak_dataset (83).jpg,tmv,0.994622,tmv,True,mayoritas,0.000270,0.002179,0.000733,0.000581,0.994622,0.001614
+unit_764,tmv,tmv,0.743429,True,1,IMG_20260822_140915_237.jpg,tmv,0.743429,tmv,True,mayoritas,0.064044,0.002387,0.032860,0.009002,0.743429,0.148278
+unit_768,wildfire,wildfire,0.756650,True,1,IMG_20260822_163442_124.jpg,wildfire,0.756650,wildfire,True,mayoritas,0.023995,0.000724,0.216036,0.001098,0.001496,0.756650
+unit_769,wildfire,wildfire,0.898917,True,1,Lepak_datasetjpg (13).jpg,wildfire,0.898917,wildfire,True,mayoritas,0.006781,0.002208,0.089844,0.001084,0.001166,0.898917
+unit_773,wildfire,frog_eye,0.969660,False,1,kunyadini_main__cc32f01658eb16b8.jpg,frog_eye,0.969660,frog_eye,False,mayoritas,0.004765,0.006417,0.969660,0.000122,0.009262,0.009774
+unit_774,wildfire,wildfire,0.974032,True,1,IMG_20260822_163947_611.jpg,wildfire,0.974032,wildfire,True,mayoritas,0.020369,0.000395,0.000663,0.000766,0.003776,0.974032
+unit_779,wildfire,wildfire,0.990374,True,1,Lepak_datasetjpg (4).jpg,wildfire,0.990374,wildfire,True,mayoritas,0.008292,0.000039,0.000973,0.000089,0.000233,0.990374
+unit_782,wildfire,tmv,0.878847,False,1,Lepak_datasetjpg (28).jpg,tmv,0.878847,tmv,False,mayoritas,0.008278,0.009202,0.000993,0.000196,0.878847,0.102484
+unit_784,wildfire,wildfire,0.912330,True,1,Lepak_datasetjpg (5).jpg,wildfire,0.912330,wildfire,True,mayoritas,0.032993,0.021715,0.013023,0.011680,0.008258,0.912330

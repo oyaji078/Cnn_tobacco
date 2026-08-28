@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: tobacco_leaf_postgres
+    environment:
+      POSTGRES_DB: tobacco_leaf
+      POSTGRES_USER: tobacco_leaf
+      POSTGRES_PASSWORD: tobacco_leaf_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

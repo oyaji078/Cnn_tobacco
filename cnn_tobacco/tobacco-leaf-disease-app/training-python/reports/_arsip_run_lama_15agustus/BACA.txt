@@ -1,0 +1,15 @@
+ARSIP — BUKAN HASIL TERBARU
+===========================
+
+Isi folder ini berasal dari dataset LAMA (711 gambar, 355 daun) dan
+model LAMA, tertanggal 15 Agustus 2026. JANGAN dipakai sebagai hasil.
+
+Penggantinya yang berlaku sekarang:
+
+  source_leaf_overlap_report.txt  ->  Dataset_citra1_balanced\REPORT.txt
+  source_leaf_split_audit.csv     ->  Dataset_citra1_balanced\manifest.csv
+
+REPORT.txt itu lebih ketat: pengelompokan daun tidak hanya dari pola nama
+file, tetapi juga md5 dan perceptual hash, sehingga augmentasi dan salinan
+ikut terdeteksi. Hasilnya nol kebocoran antar split, terverifikasi ulang
+secara independen.

@@ -1,0 +1,82 @@
+model:
+  backbone: EfficientNetV2B0
+  pretrained: imagenet
+  input_size: 224
+  num_classes: 6
+  # Urutan kelas = urutan index output softmax/ONNX. Alfabetis, sama persis
+  # dengan urutan folder di dataset DAN dengan disease.Classes di backend Go:
+  #   0=brown_spot 1=cmv 2=frog_eye 3=healthy 4=tmv 5=wildfire
+  # Jangan mengubah urutan ini tanpa melatih ulang model dan menyesuaikan
+  # backend-go/internal/disease/disease.go + migrations/003_six_class_model.sql.
+  classes:
+    - brown_spot
+    - cmv
+    - frog_eye
+    - healthy
+    - tmv
+    - wildfire
+
+  # Bobot awal backbone diambil dari model 16 kelas lama. Backbone itu sudah
+  # ter-fine-tune ke citra daun tembakau (termasuk keenam kelas ini), jadi
+  # titik awalnya lebih baik daripada ImageNet mentah.
+  #
+  # PENTING: hanya layer backbone yang dimuat. Classifier 16 kelas
+  # (classifier_batch_norm, classifier_dense, probabilities Dense(16))
+  # SENGAJA TIDAK dimuat — head 6 kelas selalu diinisialisasi baru.
+  # Set null untuk mulai murni dari ImageNet.
+  init_backbone_from: "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\models_16class_backup\\best\\best_model.keras"
+
+# Dataset_citra1 — subset 6 kelas final, 100% citra asli (tanpa file *_aug atau
+# *_paste). Split train/val/test sudah tersedia dan TIDAK di-split ulang.
+#   train 567 / val 72 / test 72  = 711 gambar
+#   brown_spot 80/10/10  cmv 82/10/10  frog_eye 80/10/10
+#   healthy    80/10/10  tmv 103/14/14 wildfire 142/18/18
+# Citra sudah dinormalisasi Shades-of-Gray colour constancy di disk, sama
+# dengan yang diterapkan backend Go saat inferensi.
+dataset:
+  path: "D:\\cnn_tobacco\\cnn_tobacco\\tobacco_dataset_project\\Dataset_citra1"
+  train_dir: train
+  valid_dir: val
+  test_dir: test
+
+training:
+  batch_size: 16
+  loss: categorical_crossentropy
+  label_smoothing: 0.05
+  optimizer: AdamW
+  primary_metric: macro_f1
+  random_seed: 42
+
+stage_1_transfer_learning:
+  freeze_backbone: true
+  epochs: 15
+  learning_rate: 0.001
+
+stage_2_fine_tuning:
+  unfreeze_ratio: 0.25
+  epochs: 25
+  learning_rate: 0.00003
+
+# lr_max sengaja DI BAWAH learning_rate stage 2, untuk menahan overfit pada
+# dataset kecil dengan backbone terbuka.
+stage_3_snapshot:
+  enabled: true
+  snapshot_count: 3
+  epoch_per_snapshot: 6
+  total_epoch: 18
+  lr_max: 0.00002
+  lr_min: 0.000001
+  scheduler: cosine_annealing_restart
+
+regularization:
+  dropout_1: 0.3
+  dropout_2: 0.2
+  # Dataset_citra1 tidak memakai oversampling sama sekali, dan rasio kelas
+  # terkecil:terbesar hanya 80:142 (1,8:1) — masih ringan, jadi class weight
+  # tidak diperlukan.
+  class_weight: false
+
+export:
+  format: onnx
+  opset: 17
+  output_path: ../backend-go/models/best_model.onnx

@@ -1,0 +1,11 @@
+no,filename,filepath,true_class,predicted_class,confidence,top2_class,top2_probability,top1_top2_margin
+1,Lepak_dataset (52).jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\frog_eye\Lepak_dataset (52).jpg,frog_eye,frog_eye,0.370224,cmv,0.317376,0.052849
+2,TV3_8_IMG_0429.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\cmv\TV3_8_IMG_0429.jpg,cmv,cmv,0.387600,healthy,0.308507,0.079093
+3,TV3_8_IMG_9078.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\cmv\TV3_8_IMG_9078.jpg,cmv,cmv,0.397887,brown_spot,0.372061,0.025825
+4,Lepak_dataset (5).jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\cmv\Lepak_dataset (5).jpg,cmv,cmv,0.465762,healthy,0.343293,0.122469
+5,TV3_3_IMG_1662.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\frog_eye\TV3_3_IMG_1662.jpg,frog_eye,frog_eye,0.472933,healthy,0.235067,0.237866
+6,Lepak_dataset (11).jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\frog_eye\Lepak_dataset (11).jpg,frog_eye,frog_eye,0.492398,wildfire,0.448958,0.043440
+7,TV6_12_IMG_1153.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\cmv\TV6_12_IMG_1153.jpg,cmv,cmv,0.519546,wildfire,0.452927,0.066619
+8,healthy-32-_jpeg_jpg.rf.16cc3578149da4eaa1aa2e747e2ac9f7.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\healthy\healthy-32-_jpeg_jpg.rf.16cc3578149da4eaa1aa2e747e2ac9f7.jpg,healthy,healthy,0.541491,frog_eye,0.369697,0.171795
+9,TV6_2_IMG_2258.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\wildfire\TV6_2_IMG_2258.jpg,wildfire,wildfire,0.597955,cmv,0.316844,0.281111
+10,TV3_16_IMG_0415.jpg,D:\cnn_tobacco\cnn_tobacco\tobacco_dataset_project\Dataset_citra1_balanced\test\healthy\TV3_16_IMG_0415.jpg,healthy,healthy,0.599554,frog_eye,0.283588,0.315966

@@ -1,0 +1,100 @@
+model:
+  backbone: EfficientNetV2B0
+  pretrained: imagenet
+  input_size: 224
+  num_classes: 6
+  # Urutan kelas = urutan index output softmax/ONNX. Alfabetis, sama persis
+  # dengan urutan folder di dataset DAN dengan disease.Classes di backend Go:
+  #   0=brown_spot 1=cmv 2=frog_eye 3=healthy 4=tmv 5=wildfire
+  # Jangan mengubah urutan ini tanpa melatih ulang model dan menyesuaikan
+  # backend-go/internal/disease/disease.go + migrations/003_six_class_model.sql.
+  classes:
+    - brown_spot
+    - cmv
+    - frog_eye
+    - healthy
+    - tmv
+    - wildfire
+
+  # Bobot awal backbone diambil dari model 16 kelas lama. Backbone itu sudah
+  # ter-fine-tune ke citra daun tembakau (termasuk keenam kelas ini), jadi
+  # titik awalnya lebih baik daripada ImageNet mentah.
+  #
+  # PENTING: hanya layer backbone yang dimuat. Classifier 16 kelas
+  # (classifier_batch_norm, classifier_dense, probabilities Dense(16))
+  # SENGAJA TIDAK dimuat — head 6 kelas selalu diinisialisasi baru.
+  # Set null untuk mulai murni dari ImageNet.
+  init_backbone_from: "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\models_16class_backup\\best\\best_model.keras"
+
+# Dataset_citra1_balanced — dibangun oleh src/rebalance_dataset.py dari
+# Dataset_citra1. Dataset sumber tidak diubah; untuk kembali ke split lama,
+# cukup arahkan path di bawah ke Dataset_citra1 dan kembalikan EXPECTED_COUNTS
+# di src/validate_6class.py.
+#
+#   train 830 / val 132 / test 178 = 1140 gambar (dari 786 unit independen)
+#
+# Split dibagi per UNIT, bukan per file. Satu unit = satu daun atau satu gambar
+# asli; TV3 dan TV6 adalah dua tampilan daun yang sama dan selalu berada di
+# split yang sama. val dan test dibuat rata 15 dan 20 unit per kelas, sehingga
+# macro F1 dan confusion matrix tidak dibobot diam-diam oleh kelas yang
+# kebetulan punya lebih banyak foto. Jumlah FILE tetap tidak rata karena satu
+# daun bisa menyumbang dua tampilan.
+#
+# Yang dibuang saat pembangunan: 99 file salinan dan augmentasi yang tersimpan
+# sebagai file (103 file Roboflow ternyata hanya 17 gambar asli), serta 4 file
+# berlabel bertentangan yang dikarantina ke _review/label_conflict/ dan TIDAK
+# ikut training sampai labelnya ditentukan.
+#
+# SELURUH citra dinormalisasi Shades-of-Gray colour constancy di disk dengan
+# parameter yang sama persis dengan backend-go/internal/preprocessing
+# (Minkowski p=6). Di Dataset_citra1 hanya citra TV3/TV6 yang ternormalisasi,
+# sedangkan tambahan Lepak/Roboflow/kamera HP masih mentah.
+dataset:
+  path: "D:\\cnn_tobacco\\cnn_tobacco\\tobacco_dataset_project\\Dataset_citra1_balanced"
+  train_dir: train
+  valid_dir: val
+  test_dir: test
+
+training:
+  batch_size: 16
+  loss: categorical_crossentropy
+  label_smoothing: 0.05
+  optimizer: AdamW
+  primary_metric: macro_f1
+  random_seed: 42
+
+stage_1_transfer_learning:
+  freeze_backbone: true
+  epochs: 15
+  learning_rate: 0.001
+
+stage_2_fine_tuning:
+  unfreeze_ratio: 0.25
+  epochs: 25
+  learning_rate: 0.00003
+
+# lr_max sengaja DI BAWAH learning_rate stage 2, untuk menahan overfit pada
+# dataset kecil dengan backbone terbuka.
+stage_3_snapshot:
+  enabled: true
+  snapshot_count: 3
+  epoch_per_snapshot: 6
+  total_epoch: 18
+  lr_max: 0.00002
+  lr_min: 0.000001
+  scheduler: cosine_annealing_restart
+
+regularization:
+  dropout_1: 0.3
+  dropout_2: 0.2
+  # Tidak ada oversampling dan tidak ada gambar train yang dipangkas: membuang
+  # citra sah dari dataset sekecil ini lebih merugikan daripada ketimpangannya.
+  # Ketimpangan train yang tersisa (cmv 82 file vs tmv 182 file, 2,2:1)
+  # ditangani lewat class weight. Bobot dihitung otomatis oleh
+  # dataset.compute_class_weights dari isi folder, bukan ditulis tangan.
+  class_weight: true
+
+export:
+  format: onnx
+  opset: 17
+  output_path: ../backend-go/models/best_model.onnx

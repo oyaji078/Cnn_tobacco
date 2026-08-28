@@ -1,0 +1,1244 @@
+split_baru,kelas,nama_file,split_lama,sumber,unit_id
+train,brown_spot,IMG_20260822_141932_968.jpg,val,kamera_hp,1
+train,brown_spot,TV3_2_IMG_0914.jpg,train,TV3,2
+train,brown_spot,TV6_6_IMG_0914.jpg,train,TV6,2
+train,brown_spot,TV3_2_IMG_0237.jpg,train,TV3,3
+train,brown_spot,TV6_6_IMG_0237.jpg,train,TV6,3
+train,brown_spot,TV3_2_IMG_1033.jpg,val,TV3,4
+train,brown_spot,TV6_6_IMG_1033.jpg,val,TV6,4
+train,brown_spot,TV3_2_IMG_0996.jpg,train,TV3,5
+train,brown_spot,TV6_6_IMG_0996.jpg,train,TV6,5
+train,brown_spot,TV3_2_IMG_0868.jpg,val,TV3,6
+train,brown_spot,TV6_6_IMG_0868.jpg,val,TV6,6
+train,brown_spot,arth_solanki_extra__1be733734962e9a5.jpg,test,lain,7
+train,brown_spot,IMG_20260822_163112_518.jpg,test,kamera_hp,8
+train,brown_spot,TV3_2_IMG_1602.jpg,train,TV3,9
+train,brown_spot,TV6_6_IMG_1602.jpg,train,TV6,9
+train,brown_spot,TV3_2_IMG_1807.jpg,train,TV3,10
+train,brown_spot,TV6_6_IMG_1807.jpg,train,TV6,10
+train,brown_spot,IMG_20260822_141229_746.jpg,val,kamera_hp,11
+train,brown_spot,IMG_20260822_141936_371.jpg,val,kamera_hp,12
+train,brown_spot,IMG_20260822_161316_711.jpg,test,kamera_hp,13
+train,brown_spot,IMG_20260822_161134_637.jpg,test,kamera_hp,14
+train,brown_spot,IMG_20260822_141548_709.jpg,val,kamera_hp,15
+train,brown_spot,TV3_2_IMG_0947.jpg,val,TV3,16
+train,brown_spot,TV6_6_IMG_0947.jpg,val,TV6,16
+train,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.013a39c7cfd872ea1e27c927fbfebee3.jpg,test,roboflow,17
+train,brown_spot,IMG_20260822_140952_588.jpg,val,kamera_hp,18
+train,brown_spot,IMG_20260822_161122_509.jpg,test,kamera_hp,19
+train,brown_spot,TV3_2_IMG_1264.jpg,train,TV3,20
+train,brown_spot,TV6_6_IMG_1264.jpg,train,TV6,20
+train,brown_spot,TV3_2_IMG_8727.jpg,train,TV3,21
+train,brown_spot,TV6_6_IMG_8727.jpg,train,TV6,21
+train,brown_spot,TV3_2_IMG_8795.jpg,val,TV3,22
+train,brown_spot,TV6_6_IMG_8795.jpg,val,TV6,22
+train,brown_spot,TV3_2_IMG_0946.jpg,train,TV3,23
+train,brown_spot,TV6_6_IMG_0946.jpg,train,TV6,23
+train,brown_spot,IMG_20260822_141824_833.jpg,val,kamera_hp,24
+train,brown_spot,Lepak_dataset (7).jpg,test,lepak,25
+train,brown_spot,IMG_20260822_141622_825.jpg,val,kamera_hp,26
+train,brown_spot,IMG_20260822_140941_510.jpg,val,kamera_hp,27
+train,brown_spot,IMG_20260822_141517_416.jpg,val,kamera_hp,28
+train,brown_spot,IMG_20260822_161108_334.jpg,test,kamera_hp,29
+train,brown_spot,Lepak_dataset (11).jpg,test,lepak,30
+train,brown_spot,TV3_2_IMG_9921.jpg,train,TV3,31
+train,brown_spot,TV6_6_IMG_9921.jpg,train,TV6,31
+train,brown_spot,TV3_2_IMG_1150.jpg,train,TV3,32
+train,brown_spot,TV6_6_IMG_1150.jpg,train,TV6,32
+train,brown_spot,TV3_2_IMG_0831.jpg,train,TV3,33
+train,brown_spot,TV6_6_IMG_0831.jpg,train,TV6,33
+train,brown_spot,TV3_2_IMG_8191.jpg,train,TV3,34
+train,brown_spot,TV6_6_IMG_8191.jpg,train,TV6,34
+train,brown_spot,IMG_20260822_141253_722.jpg,val,kamera_hp,35
+train,brown_spot,TV3_2_IMG_0242.jpg,train,TV3,36
+train,brown_spot,TV6_6_IMG_0242.jpg,train,TV6,36
+train,brown_spot,IMG_20260822_141604_219.jpg,val,kamera_hp,37
+train,brown_spot,TV3_2_IMG_1092.jpg,train,TV3,38
+train,brown_spot,TV6_6_IMG_1092.jpg,train,TV6,38
+train,brown_spot,TV3_2_IMG_8756.jpg,train,TV3,39
+train,brown_spot,TV6_6_IMG_8756.jpg,train,TV6,39
+train,brown_spot,TV3_2_IMG_1464.jpg,train,TV3,40
+train,brown_spot,TV6_6_IMG_1464.jpg,train,TV6,40
+train,brown_spot,IMG_20260816_134256_814.jpg,test,kamera_hp,41
+train,brown_spot,IMG_20260822_141237_521.jpg,val,kamera_hp,42
+train,brown_spot,IMG_20260822_141448_228.jpg,val,kamera_hp,43
+train,brown_spot,download_jpg.rf.7358447a18277a9c61461e26af323afa.jpg,test,roboflow,44
+train,brown_spot,kunyadini_main__caf412993d454b6c.jpg,test,lain,45
+train,brown_spot,TV3_2_IMG_1211.jpg,train,TV3,46
+train,brown_spot,TV6_6_IMG_1211.jpg,train,TV6,46
+train,brown_spot,IMG_20260822_141026_368.jpg,val,kamera_hp,47
+train,brown_spot,Lepak_dataset (12).jpg,test,lepak,48
+train,brown_spot,TV3_2_IMG_0155.jpg,test,TV3,49
+train,brown_spot,TV6_6_IMG_0155.jpg,test,TV6,49
+train,brown_spot,Lepak_dataset (8).jpg,test,lepak,50
+train,brown_spot,IMG_20260822_141654_552.jpg,val,kamera_hp,51
+train,brown_spot,Lepak_dataset (15).jpg,test,lepak,52
+train,brown_spot,TV3_2_IMG_1549.jpg,train,TV3,53
+train,brown_spot,TV6_6_IMG_1549.jpg,train,TV6,53
+train,brown_spot,bugwood-1235160_jpg.rf.15fac18be9b98a6aee1f5be5609b9f96.jpg,test,roboflow,54
+train,brown_spot,Lepak_dataset (10).jpg,test,lepak,55
+train,brown_spot,IMG_20260822_155649_025.jpg,test,kamera_hp,56
+train,brown_spot,TV3_2_IMG_0983.jpg,val,TV3,57
+train,brown_spot,TV6_6_IMG_0983.jpg,val,TV6,57
+train,brown_spot,TV3_2_IMG_1594.jpg,train,TV3,58
+train,brown_spot,TV6_6_IMG_1594.jpg,train,TV6,58
+train,brown_spot,Lepak_dataset (2).jpg,test,lepak,59
+train,brown_spot,TV3_2_IMG_0267.jpg,train,TV3,60
+train,brown_spot,TV6_6_IMG_0267.jpg,train,TV6,60
+train,brown_spot,IMG_20260822_141725_523.jpg,val,kamera_hp,61
+train,brown_spot,IMG_20260822_155628_909.jpg,test,kamera_hp,62
+train,brown_spot,Lepak_dataset (6).jpg,test,lepak,63
+train,brown_spot,IMG_20260822_163620_961.jpg,test,kamera_hp,64
+train,brown_spot,TV3_2_IMG_0972.jpg,train,TV3,65
+train,brown_spot,TV6_6_IMG_0972.jpg,train,TV6,65
+train,brown_spot,TV3_2_IMG_0659.jpg,test,TV3,66
+train,brown_spot,TV6_6_IMG_0659.jpg,test,TV6,66
+train,brown_spot,TV3_2_IMG_1144.jpg,train,TV3,67
+train,brown_spot,TV6_6_IMG_1144.jpg,train,TV6,67
+train,brown_spot,TV3_2_IMG_1585.jpg,train,TV3,68
+train,brown_spot,TV6_6_IMG_1585.jpg,train,TV6,68
+train,brown_spot,TV3_2_IMG_1804.jpg,train,TV3,69
+train,brown_spot,TV6_6_IMG_1804.jpg,train,TV6,69
+train,brown_spot,TV3_2_IMG_8540.jpg,train,TV3,70
+train,brown_spot,TV6_6_IMG_8540.jpg,train,TV6,70
+train,brown_spot,Lepak_dataset (14).jpg,test,lepak,71
+train,brown_spot,TV3_2_IMG_0258.jpg,train,TV3,72
+train,brown_spot,TV6_6_IMG_0258.jpg,train,TV6,72
+train,brown_spot,TV3_2_IMG_0992.jpg,train,TV3,73
+train,brown_spot,TV6_6_IMG_0992.jpg,train,TV6,73
+train,cmv,TV3_8_IMG_0152.jpg,train,TV3,74
+train,cmv,TV6_12_IMG_0152.jpg,train,TV6,74
+train,cmv,TV3_8_IMG_9189.jpg,train,TV3,75
+train,cmv,TV6_12_IMG_9189.jpg,train,TV6,75
+train,cmv,TV3_8_IMG_1208.jpg,train,TV3,76
+train,cmv,TV6_12_IMG_1208.jpg,train,TV6,76
+train,cmv,TV3_8_IMG_8642.jpg,train,TV3,77
+train,cmv,TV6_12_IMG_8642.jpg,train,TV6,77
+train,cmv,Lepak_dataset (1).jpg,test,lepak,78
+train,cmv,TV3_8_IMG_8644.jpg,train,TV3,79
+train,cmv,TV6_12_IMG_8644.jpg,train,TV6,79
+train,cmv,TV3_8_IMG_0889.jpg,val,TV3,80
+train,cmv,TV6_12_IMG_0889.jpg,val,TV6,80
+train,cmv,Lepak_dataset (12).jpg,test,lepak,81
+train,cmv,TV3_8_IMG_0774.jpg,train,TV3,82
+train,cmv,TV6_12_IMG_0774.jpg,train,TV6,82
+train,cmv,TV3_8_IMG_8892.jpg,val,TV3,83
+train,cmv,TV6_12_IMG_8892.jpg,val,TV6,83
+train,cmv,Lepak_dataset (19).jpg,test,lepak,84
+train,cmv,TV3_8_IMG_9658.jpg,val,TV3,85
+train,cmv,TV6_12_IMG_9658.jpg,val,TV6,85
+train,cmv,Lepak_dataset (15).jpg,test,lepak,86
+train,cmv,TV3_8_IMG_7833.jpg,train,TV3,87
+train,cmv,TV6_12_IMG_7833.jpg,train,TV6,87
+train,cmv,Lepak_dataset (14).jpg,test,lepak,88
+train,cmv,TV3_8_IMG_9191.jpg,train,TV3,89
+train,cmv,TV6_12_IMG_9191.jpg,train,TV6,89
+train,cmv,TV3_8_IMG_1427.jpg,train,TV3,90
+train,cmv,TV6_12_IMG_1427.jpg,train,TV6,90
+train,cmv,Lepak_dataset (25).jpg,test,lepak,91
+train,cmv,Lepak_dataset (10).jpg,test,lepak,92
+train,cmv,TV3_8_IMG_9301.jpg,test,TV3,93
+train,cmv,TV6_12_IMG_9301.jpg,test,TV6,93
+train,cmv,TV3_8_IMG_1300.jpg,train,TV3,94
+train,cmv,TV6_12_IMG_1300.jpg,train,TV6,94
+train,cmv,TV3_8_IMG_1435.jpg,train,TV3,95
+train,cmv,TV6_12_IMG_1435.jpg,train,TV6,95
+train,cmv,Lepak_dataset (21).jpg,test,lepak,96
+train,cmv,Lepak_dataset (16).jpg,test,lepak,97
+train,cmv,TV3_8_IMG_7878.jpg,val,TV3,98
+train,cmv,TV6_12_IMG_7878.jpg,val,TV6,98
+train,cmv,TV3_8_IMG_8663.jpg,train,TV3,99
+train,cmv,TV6_12_IMG_8663.jpg,train,TV6,99
+train,cmv,TV3_8_IMG_9692.jpg,train,TV3,100
+train,cmv,TV6_12_IMG_9692.jpg,train,TV6,100
+train,cmv,TV3_8_IMG_1433.jpg,test,TV3,101
+train,cmv,TV6_12_IMG_1433.jpg,test,TV6,101
+train,cmv,Lepak_dataset (8).jpg,test,lepak,102
+train,cmv,Lepak_dataset (20).jpg,test,lepak,103
+train,cmv,TV3_8_IMG_9305.jpg,train,TV3,104
+train,cmv,TV6_12_IMG_9305.jpg,train,TV6,104
+train,cmv,TV3_8_IMG_8659.jpg,train,TV3,105
+train,cmv,TV6_12_IMG_8659.jpg,train,TV6,105
+train,cmv,TV3_8_IMG_1432.jpg,train,TV3,106
+train,cmv,TV6_12_IMG_1432.jpg,train,TV6,106
+train,cmv,Lepak_dataset (18).jpg,test,lepak,107
+train,cmv,TV3_8_IMG_0697.jpg,train,TV3,108
+train,cmv,TV6_12_IMG_0697.jpg,train,TV6,108
+train,cmv,TV3_8_IMG_8647.jpg,train,TV3,109
+train,cmv,TV6_12_IMG_8647.jpg,train,TV6,109
+train,cmv,TV3_8_IMG_1069.jpg,train,TV3,110
+train,cmv,TV6_12_IMG_1069.jpg,train,TV6,110
+train,cmv,Lepak_dataset (27).jpg,test,lepak,111
+train,cmv,Lepak_dataset (34).jpg,test,lepak,112
+train,cmv,TV3_8_IMG_8630.jpg,train,TV3,113
+train,cmv,TV6_12_IMG_8630.jpg,train,TV6,113
+train,cmv,Lepak_dataset (29).jpg,test,lepak,114
+train,cmv,Lepak_dataset (26).jpg,test,lepak,115
+train,cmv,Lepak_dataset (23).jpg,test,lepak,116
+train,cmv,TV3_8_IMG_0534.jpg,train,TV3,117
+train,cmv,TV6_12_IMG_0534.jpg,train,TV6,117
+train,cmv,Lepak_dataset (36).jpg,test,lepak,118
+train,cmv,Lepak_dataset (6).jpg,test,lepak,119
+train,cmv,TV3_8_IMG_0685.jpg,train,TV3,120
+train,cmv,TV6_12_IMG_0685.jpg,train,TV6,120
+train,cmv,TV3_8_IMG_9312.jpg,train,TV3,121
+train,cmv,TV6_12_IMG_9312.jpg,train,TV6,121
+train,cmv,TV3_8_IMG_8648.jpg,train,TV3,122
+train,cmv,TV6_12_IMG_8648.jpg,train,TV6,122
+train,cmv,Lepak_dataset (24).jpg,test,lepak,123
+train,cmv,Lepak_dataset (32).jpg,test,lepak,124
+train,cmv,Lepak_dataset (17).jpg,test,lepak,125
+train,frog_eye,TV3_3_IMG_8119.jpg,train,TV3,126
+train,frog_eye,TV6_7_IMG_8119.jpg,train,TV6,126
+train,frog_eye,TV3_3_IMG_8333.jpg,val,TV3,127
+train,frog_eye,TV6_7_IMG_8333.jpg,val,TV6,127
+train,frog_eye,Lepak_dataset (27).jpg,test,lepak,128
+train,frog_eye,TV3_3_IMG_8987.jpg,train,TV3,129
+train,frog_eye,TV6_7_IMG_8987.jpg,train,TV6,129
+train,frog_eye,Lepak_dataset (5).jpg,test,lepak,130
+train,frog_eye,Lepak_dataset (26).jpg,test,lepak,131
+train,frog_eye,Lepak_dataset (25).jpg,test,lepak,132
+train,frog_eye,TV3_3_IMG_1688.jpg,train,TV3,133
+train,frog_eye,TV6_7_IMG_1688.jpg,train,TV6,133
+train,frog_eye,TV3_3_IMG_8505.jpg,test,TV3,134
+train,frog_eye,TV6_7_IMG_8505.jpg,test,TV6,134
+train,frog_eye,Lepak_dataset (9).jpg,test,lepak,135
+train,frog_eye,image_processing20220902-1323621-8ev7f7_jpg.rf.782dc4d91e9827e06eb0025ae8db65f9.jpg,test,roboflow,136
+train,frog_eye,Lepak_dataset (21).jpg,test,lepak,137
+train,frog_eye,Lepak_dataset (32).jpg,test,lepak,138
+train,frog_eye,TV3_3_IMG_0255.jpg,val,TV3,139
+train,frog_eye,TV6_7_IMG_0255.jpg,val,TV6,139
+train,frog_eye,Lepak_dataset (44).jpg,test,lepak,140
+train,frog_eye,Lepak_dataset (8).jpg,test,lepak,141
+train,frog_eye,Lepak_dataset (56).jpg,test,lepak,142
+train,frog_eye,Lepak_dataset (50).jpg,test,lepak,143
+train,frog_eye,TV3_3_IMG_0076.jpg,train,TV3,144
+train,frog_eye,TV6_7_IMG_0076.jpg,train,TV6,144
+train,frog_eye,4211_jpg.rf.305376c4388d111a4ff8f411aa4e3df6.jpg,test,roboflow,145
+train,frog_eye,Lepak_dataset (51).jpg,test,lepak,146
+train,frog_eye,TV3_3_IMG_9099.jpg,train,TV3,147
+train,frog_eye,TV6_7_IMG_9099.jpg,train,TV6,147
+train,frog_eye,Lepak_dataset (28).jpg,test,lepak,148
+train,frog_eye,Lepak_dataset (19).jpg,test,lepak,149
+train,frog_eye,TV3_3_IMG_1259.jpg,train,TV3,150
+train,frog_eye,TV6_7_IMG_1259.jpg,train,TV6,150
+train,frog_eye,TV3_3_IMG_0670.jpg,test,TV3,151
+train,frog_eye,TV6_7_IMG_0670.jpg,test,TV6,151
+train,frog_eye,Lepak_dataset (45).jpg,test,lepak,152
+train,frog_eye,arth_solanki_extra__92427035e28e215e.jpg,test,lain,153
+train,frog_eye,TV3_3_IMG_1748.jpg,test,TV3,154
+train,frog_eye,TV6_7_IMG_1748.jpg,test,TV6,154
+train,frog_eye,Lepak_dataset (6).jpg,test,lepak,155
+train,frog_eye,TV3_3_IMG_8441.jpg,train,TV3,156
+train,frog_eye,TV6_7_IMG_8441.jpg,train,TV6,156
+train,frog_eye,Lepak_dataset (43).jpg,test,lepak,157
+train,frog_eye,Lepak_dataset (23).jpg,test,lepak,158
+train,frog_eye,arth_solanki_extra__cea51f4f248df353.jpg,test,lain,159
+train,frog_eye,TV3_3_IMG_1738.jpg,train,TV3,160
+train,frog_eye,TV6_7_IMG_1738.jpg,train,TV6,160
+train,frog_eye,Zachariah-Hansen3_jpg.rf.b18e09b78430972b8babe8ce11093bf5.jpg,test,roboflow,161
+train,frog_eye,Lepak_dataset (2).jpg,test,lepak,162
+train,frog_eye,TV3_3_IMG_8986.jpg,train,TV3,163
+train,frog_eye,TV6_7_IMG_8986.jpg,train,TV6,163
+train,frog_eye,Lepak_dataset (15).jpg,test,lepak,164
+train,frog_eye,Lepak_dataset (29).jpg,test,lepak,165
+train,frog_eye,TV3_3_IMG_0275.jpg,train,TV3,166
+train,frog_eye,TV6_7_IMG_0275.jpg,train,TV6,166
+train,frog_eye,TV3_3_IMG_8315.jpg,train,TV3,167
+train,frog_eye,TV6_7_IMG_8315.jpg,train,TV6,167
+train,frog_eye,TV3_3_IMG_0272.jpg,train,TV3,168
+train,frog_eye,TV6_7_IMG_0272.jpg,train,TV6,168
+train,frog_eye,Lepak_dataset (24).jpg,test,lepak,169
+train,frog_eye,Lepak_dataset (36).jpg,test,lepak,170
+train,frog_eye,TV3_3_IMG_0716.jpg,train,TV3,171
+train,frog_eye,TV6_7_IMG_0716.jpg,train,TV6,171
+train,frog_eye,TV3_3_IMG_0263.jpg,train,TV3,172
+train,frog_eye,TV6_7_IMG_0263.jpg,train,TV6,172
+train,frog_eye,Lepak_dataset (7).jpg,test,lepak,173
+train,frog_eye,TV3_3_IMG_0650.jpg,train,TV3,174
+train,frog_eye,TV6_7_IMG_0650.jpg,train,TV6,174
+train,frog_eye,TV3_3_IMG_0055.jpg,train,TV3,175
+train,frog_eye,TV6_7_IMG_0055.jpg,train,TV6,175
+train,frog_eye,Lepak_dataset (40).jpg,test,lepak,176
+train,frog_eye,Lepak_dataset (38).jpg,test,lepak,177
+train,frog_eye,Lepak_dataset (1).jpg,test,lepak,178
+train,frog_eye,Lepak_dataset (20).jpg,test,lepak,179
+train,frog_eye,Early_FLS_jpg.rf.026101c91275e89e4cf01cf47ecb7040.jpg,test,roboflow,180
+train,frog_eye,TV3_3_IMG_8244.jpg,train,TV3,181
+train,frog_eye,TV6_7_IMG_8244.jpg,train,TV6,181
+train,frog_eye,Lepak_dataset (3).jpg,test,lepak,182
+train,frog_eye,Lepak_dataset (16).jpg,test,lepak,183
+train,frog_eye,TV3_3_IMG_0277.jpg,train,TV3,184
+train,frog_eye,TV6_7_IMG_0277.jpg,train,TV6,184
+train,frog_eye,Lepak_dataset (34).jpg,test,lepak,185
+train,frog_eye,Lepak_dataset (58).jpg,test,lepak,186
+train,frog_eye,TV3_3_IMG_0262.jpg,train,TV3,187
+train,frog_eye,TV6_7_IMG_0262.jpg,train,TV6,187
+train,frog_eye,TV3_3_IMG_0191.jpg,train,TV3,188
+train,frog_eye,TV6_7_IMG_0191.jpg,train,TV6,188
+train,frog_eye,TV3_3_IMG_1479.jpg,train,TV3,189
+train,frog_eye,TV6_7_IMG_1479.jpg,train,TV6,189
+train,frog_eye,TV3_3_IMG_8275.jpg,train,TV3,190
+train,frog_eye,TV6_7_IMG_8275.jpg,train,TV6,190
+train,frog_eye,TV3_3_IMG_9856.jpg,train,TV3,191
+train,frog_eye,TV6_7_IMG_9856.jpg,train,TV6,191
+train,frog_eye,TV3_3_IMG_8352.jpg,train,TV3,192
+train,frog_eye,TV6_7_IMG_8352.jpg,train,TV6,192
+train,frog_eye,TV3_3_IMG_0600.jpg,train,TV3,193
+train,frog_eye,TV6_7_IMG_0600.jpg,train,TV6,193
+train,frog_eye,Lepak_dataset (37).jpg,test,lepak,194
+train,frog_eye,TV3_3_IMG_0557.jpg,train,TV3,195
+train,frog_eye,TV6_7_IMG_0557.jpg,train,TV6,195
+train,frog_eye,TV3_3_IMG_1741.jpg,train,TV3,196
+train,frog_eye,TV6_7_IMG_1741.jpg,train,TV6,196
+train,frog_eye,Lepak_dataset (49).jpg,test,lepak,197
+train,frog_eye,Lepak_dataset (55).jpg,test,lepak,198
+train,frog_eye,Lepak_dataset (22).jpg,test,lepak,199
+train,frog_eye,TV3_3_IMG_8296.jpg,train,TV3,200
+train,frog_eye,TV6_7_IMG_8296.jpg,train,TV6,200
+train,frog_eye,Lepak_dataset (41).jpg,test,lepak,201
+train,frog_eye,Lepak_dataset (14).jpg,test,lepak,202
+train,frog_eye,Lepak_dataset (17).jpg,test,lepak,203
+train,frog_eye,TV3_3_IMG_0614.jpg,val,TV3,204
+train,frog_eye,TV6_7_IMG_0614.jpg,val,TV6,204
+train,frog_eye,Lepak_dataset (39).jpg,test,lepak,205
+train,frog_eye,Lepak_dataset (33).jpg,test,lepak,206
+train,frog_eye,Lepak_dataset (30).jpg,test,lepak,207
+train,frog_eye,Lepak_dataset (54).jpg,test,lepak,208
+train,frog_eye,Lepak_dataset (13).jpg,test,lepak,209
+train,frog_eye,TV3_3_IMG_9071.jpg,train,TV3,210
+train,frog_eye,TV6_7_IMG_9071.jpg,train,TV6,210
+train,healthy,Lepak_dataset (18).jpg,test,lepak,211
+train,healthy,IMG_20260822_142548_505.jpg,val,kamera_hp,212
+train,healthy,Lepak_dataset (12).jpg,test,lepak,213
+train,healthy,TV3_16_IMG_0905.jpg,train,TV3,214
+train,healthy,TV6_20_IMG_0905.jpg,train,TV6,214
+train,healthy,Lepak_dataset (14).jpg,test,lepak,215
+train,healthy,TV3_16_IMG_0767.jpg,train,TV3,216
+train,healthy,TV6_20_IMG_0767.jpg,train,TV6,216
+train,healthy,Lepak_dataset (81).jpg,test,lepak,217
+train,healthy,TV3_16_IMG_0363.jpg,train,TV3,218
+train,healthy,TV6_20_IMG_0363.jpg,train,TV6,218
+train,healthy,Lepak_dataset (16).jpg,test,lepak,219
+train,healthy,Lepak_dataset (36).jpg,test,lepak,220
+train,healthy,IMG_20260822_142413_855.jpg,val,kamera_hp,221
+train,healthy,Lepak_dataset (30).jpg,test,lepak,222
+train,healthy,Lepak_dataset (41).jpg,test,lepak,223
+train,healthy,IMG_20260822_142453_512.jpg,val,kamera_hp,224
+train,healthy,TV3_16_IMG_0384.jpg,train,TV3,225
+train,healthy,TV6_20_IMG_0384.jpg,train,TV6,225
+train,healthy,TV3_16_IMG_1441.jpg,train,TV3,226
+train,healthy,TV6_20_IMG_1441.jpg,train,TV6,226
+train,healthy,Lepak_dataset (19).jpg,test,lepak,227
+train,healthy,TV3_16_IMG_0355.jpg,test,TV3,228
+train,healthy,TV6_20_IMG_0355.jpg,test,TV6,228
+train,healthy,Lepak_dataset (63).jpg,test,lepak,229
+train,healthy,TV3_16_IMG_0356.jpg,val,TV3,230
+train,healthy,TV6_20_IMG_0356.jpg,val,TV6,230
+train,healthy,090402-tobacco-vmed-6a_webp.rf.8692ccacc68b7fbdec6810c00062eb93.jpg,test,roboflow,231
+train,healthy,IMG_20260822_142550_635.jpg,val,kamera_hp,232
+train,healthy,Lepak_dataset (86).jpg,test,lepak,233
+train,healthy,Lepak_dataset (9).jpg,test,lepak,234
+train,healthy,Lepak_dataset (60).jpg,test,lepak,235
+train,healthy,Lepak_dataset (26).jpg,test,lepak,236
+train,healthy,Lepak_dataset (53).jpg,test,lepak,237
+train,healthy,Lepak_dataset (46).jpg,test,lepak,238
+train,healthy,IMG_20260822_142420_084.jpg,val,kamera_hp,239
+train,healthy,TV3_16_IMG_1414.jpg,train,TV3,240
+train,healthy,TV6_20_IMG_1414.jpg,train,TV6,240
+train,healthy,Lepak_dataset (77).jpg,test,lepak,241
+train,healthy,TV3_16_IMG_0383.jpg,val,TV3,242
+train,healthy,TV6_20_IMG_0383.jpg,val,TV6,242
+train,healthy,IMG_20260822_142432_114.jpg,val,kamera_hp,243
+train,healthy,Lepak_dataset (85).jpg,test,lepak,244
+train,healthy,TV3_16_IMG_0412.jpg,val,TV3,245
+train,healthy,TV6_20_IMG_0412.jpg,val,TV6,245
+train,healthy,Lepak_dataset (47).jpg,test,lepak,246
+train,healthy,TV3_16_IMG_0574.jpg,test,TV3,247
+train,healthy,TV6_20_IMG_0574.jpg,test,TV6,247
+train,healthy,TV3_16_IMG_0354.jpg,train,TV3,248
+train,healthy,TV6_20_IMG_0354.jpg,train,TV6,248
+train,healthy,Lepak_dataset (74).jpg,test,lepak,249
+train,healthy,TV3_16_IMG_0548.jpg,train,TV3,250
+train,healthy,TV6_20_IMG_0548.jpg,train,TV6,250
+train,healthy,Lepak_dataset (40).jpg,test,lepak,251
+train,healthy,IMG_20260822_142439_220.jpg,val,kamera_hp,252
+train,healthy,Lepak_dataset (65).jpg,test,lepak,253
+train,healthy,Lepak_dataset (58).jpg,test,lepak,254
+train,healthy,IMG_20260822_142407_477.jpg,val,kamera_hp,255
+train,healthy,Lepak_dataset (31).jpg,test,lepak,256
+train,healthy,IMG_20260822_142617_001.jpg,val,kamera_hp,257
+train,healthy,TV3_16_IMG_0353.jpg,train,TV3,258
+train,healthy,TV6_20_IMG_0353.jpg,train,TV6,258
+train,healthy,Lepak_dataset (75).jpg,test,lepak,259
+train,healthy,TV3_16_IMG_0374.jpg,test,TV3,260
+train,healthy,TV6_20_IMG_0374.jpg,test,TV6,260
+train,healthy,IMG_20260822_142358_293.jpg,val,kamera_hp,261
+train,healthy,IMG_20260822_142509_071.jpg,val,kamera_hp,262
+train,healthy,TV3_16_IMG_0360.jpg,train,TV3,263
+train,healthy,TV6_20_IMG_0360.jpg,train,TV6,263
+train,healthy,Lepak_dataset (49).jpg,test,lepak,264
+train,healthy,Lepak_dataset (25).jpg,test,lepak,265
+train,healthy,Lepak_dataset (67).jpg,test,lepak,266
+train,healthy,Lepak_dataset (78).jpg,test,lepak,267
+train,healthy,Lepak_dataset (24).jpg,test,lepak,268
+train,healthy,IMG_20260822_142454_924.jpg,val,kamera_hp,269
+train,healthy,Lepak_dataset (7).jpg,test,lepak,270
+train,healthy,IMG_20260822_142523_883.jpg,val,kamera_hp,271
+train,healthy,IMG_20260822_142513_773.jpg,val,kamera_hp,272
+train,healthy,Lepak_dataset (32).jpg,test,lepak,273
+train,healthy,Lepak_dataset (39).jpg,test,lepak,274
+train,healthy,Lepak_dataset (68).jpg,test,lepak,275
+train,healthy,TV3_16_IMG_0375.jpg,train,TV3,276
+train,healthy,TV6_20_IMG_0375.jpg,train,TV6,276
+train,healthy,Lepak_dataset (3).jpg,test,lepak,277
+train,healthy,Lepak_dataset (72).jpg,test,lepak,278
+train,healthy,TV3_16_IMG_1439.jpg,train,TV3,279
+train,healthy,TV6_20_IMG_1439.jpg,train,TV6,279
+train,healthy,TV3_16_IMG_0562.jpg,train,TV3,280
+train,healthy,TV6_20_IMG_0562.jpg,train,TV6,280
+train,healthy,Lepak_dataset (15).jpg,test,lepak,281
+train,healthy,TV3_16_IMG_1252.jpg,train,TV3,282
+train,healthy,TV6_20_IMG_1252.jpg,train,TV6,282
+train,healthy,TV3_16_IMG_0414.jpg,val,TV3,283
+train,healthy,TV6_20_IMG_0414.jpg,val,TV6,283
+train,healthy,TV3_16_IMG_0410.jpg,train,TV3,284
+train,healthy,TV6_20_IMG_0410.jpg,train,TV6,284
+train,healthy,IMG_20260822_142503_214.jpg,val,kamera_hp,285
+train,healthy,Lepak_dataset (56).jpg,test,lepak,286
+train,healthy,Lepak_dataset (83).jpg,test,lepak,287
+train,healthy,healthy-34-_jpg.rf.134ac9fd1534e89112908e8b167f8f58.jpg,test,roboflow,288
+train,healthy,Lepak_dataset (52).jpg,test,lepak,289
+train,healthy,Lepak_dataset (55).jpg,test,lepak,290
+train,healthy,Lepak_dataset (35).jpg,test,lepak,291
+train,healthy,Lepak_dataset (80).jpg,test,lepak,292
+train,healthy,Lepak_dataset (44).jpg,test,lepak,293
+train,healthy,IMG_20260822_142519_725.jpg,val,kamera_hp,294
+train,healthy,Lepak_dataset (34).jpg,test,lepak,295
+train,healthy,Lepak_dataset (22).jpg,test,lepak,296
+train,healthy,Lepak_dataset (76).jpg,test,lepak,297
+train,healthy,TV3_16_IMG_0359.jpg,train,TV3,298
+train,healthy,TV6_20_IMG_0359.jpg,train,TV6,298
+train,healthy,TV3_16_IMG_1566.jpg,train,TV3,299
+train,healthy,TV6_20_IMG_1566.jpg,train,TV6,299
+train,healthy,IMG_20260822_142538_981.jpg,val,kamera_hp,300
+train,healthy,Lepak_dataset (6).jpg,test,lepak,301
+train,healthy,Lepak_dataset (64).jpg,test,lepak,302
+train,healthy,IMG_20260822_142456_386.jpg,val,kamera_hp,303
+train,healthy,Lepak_dataset (48).jpg,test,lepak,304
+train,healthy,TV3_16_IMG_0713.jpg,test,TV3,305
+train,healthy,TV6_20_IMG_0713.jpg,test,TV6,305
+train,healthy,TV3_16_IMG_0765.jpg,train,TV3,306
+train,healthy,TV6_20_IMG_0765.jpg,train,TV6,306
+train,healthy,TV3_16_IMG_0646.jpg,train,TV3,307
+train,healthy,TV6_20_IMG_0646.jpg,train,TV6,307
+train,healthy,TV3_16_IMG_1416.jpg,train,TV3,308
+train,healthy,TV6_20_IMG_1416.jpg,train,TV6,308
+train,healthy,Lepak_dataset (13).jpg,test,lepak,309
+train,healthy,Lepak_dataset (87).jpg,test,lepak,310
+train,healthy,Lepak_dataset (62).jpg,test,lepak,311
+train,healthy,Lepak_dataset (50).jpg,test,lepak,312
+train,healthy,TV3_16_IMG_1158.jpg,train,TV3,313
+train,healthy,TV6_20_IMG_1158.jpg,train,TV6,313
+train,healthy,Lepak_dataset (11).jpg,test,lepak,314
+train,healthy,Lepak_dataset (1).jpg,test,lepak,315
+train,healthy,Lepak_dataset (43).jpg,test,lepak,316
+train,healthy,Lepak_dataset (45).jpg,test,lepak,317
+train,healthy,Lepak_dataset (29).jpg,test,lepak,318
+train,healthy,IMG_20260822_142516_389.jpg,val,kamera_hp,319
+train,healthy,IMG_20260822_142555_843.jpg,val,kamera_hp,320
+train,healthy,Lepak_dataset (10).jpg,test,lepak,321
+train,healthy,TV3_16_IMG_1567.jpg,train,TV3,322
+train,healthy,TV6_20_IMG_1567.jpg,train,TV6,322
+train,healthy,Lepak_dataset (79).jpg,test,lepak,323
+train,healthy,TV3_16_IMG_0549.jpg,train,TV3,324
+train,healthy,TV6_20_IMG_0549.jpg,train,TV6,324
+train,healthy,Lepak_dataset (88).jpg,test,lepak,325
+train,healthy,Lepak_dataset (33).jpg,test,lepak,326
+train,healthy,TV3_16_IMG_1253.jpg,train,TV3,327
+train,healthy,TV6_20_IMG_1253.jpg,train,TV6,327
+train,healthy,Lepak_dataset (82).jpg,test,lepak,328
+train,healthy,IMG_20260822_142613_517.jpg,val,kamera_hp,329
+train,healthy,TV3_16_IMG_0543.jpg,test,TV3,330
+train,healthy,TV6_20_IMG_0543.jpg,test,TV6,330
+train,healthy,Lepak_dataset (2).jpg,test,lepak,331
+train,healthy,Lepak_dataset (42).jpg,test,lepak,332
+train,healthy,Lepak_dataset (51).jpg,test,lepak,333
+train,healthy,healthy-29-_jpg.rf.16b3e68683e73fec25bca6d2fe6aca54.jpg,test,roboflow,334
+train,healthy,Lepak_dataset (73).jpg,test,lepak,335
+train,healthy,TV3_16_IMG_0357.jpg,train,TV3,336
+train,healthy,TV6_20_IMG_0357.jpg,train,TV6,336
+train,healthy,TV3_16_IMG_1248.jpg,train,TV3,337
+train,healthy,TV6_20_IMG_1248.jpg,train,TV6,337
+train,healthy,Lepak_dataset (54).jpg,test,lepak,338
+train,healthy,Lepak_dataset (89).jpg,test,lepak,339
+train,healthy,TV3_16_IMG_1415.jpg,train,TV3,340
+train,healthy,TV6_20_IMG_1415.jpg,train,TV6,340
+train,healthy,healthy-31-_jpg.rf.3b2e84b4aad40a1bf49e3f6f5d88231a.jpg,test,roboflow,341
+train,healthy,Lepak_dataset (69).jpg,test,lepak,342
+train,healthy,TV3_16_IMG_0385.jpg,train,TV3,343
+train,healthy,TV6_20_IMG_0385.jpg,train,TV6,343
+train,healthy,TV3_16_IMG_0382.jpg,train,TV3,344
+train,healthy,TV6_20_IMG_0382.jpg,train,TV6,344
+train,healthy,TV3_16_IMG_0542.jpg,val,TV3,345
+train,healthy,TV6_20_IMG_0542.jpg,val,TV6,345
+train,tmv,TV3_7_IMG_7134.jpg,test,TV3,346
+train,tmv,TV6_11_IMG_7134.jpg,test,TV6,346
+train,tmv,TV3_7_IMG20210731112959.jpg,train,TV3,347
+train,tmv,TV6_11_IMG20210731112959.jpg,train,TV6,347
+train,tmv,Lepak_dataset (13).jpg,test,lepak,348
+train,tmv,Lepak_dataset (74).jpg,test,lepak,349
+train,tmv,Lepak_dataset (42).jpg,test,lepak,350
+train,tmv,Lepak_dataset (4).jpg,test,lepak,351
+train,tmv,TV3_7_IMG_7351.jpg,train,TV3,352
+train,tmv,TV6_11_IMG_7351.jpg,train,TV6,352
+train,tmv,Lepak_dataset (68).jpg,test,lepak,353
+train,tmv,Lepak_dataset (59).jpg,test,lepak,354
+train,tmv,Lepak_dataset (60).jpg,test,lepak,355
+train,tmv,TV3_7_IMG_6475.jpg,train,TV3,356
+train,tmv,TV6_11_IMG_6475.jpg,train,TV6,356
+train,tmv,TV3_7_IMG_7702.jpg,train,TV3,357
+train,tmv,TV6_11_IMG_7702.jpg,train,TV6,357
+train,tmv,Lepak_dataset (63).jpg,test,lepak,358
+train,tmv,Lepak_dataset (48).jpg,test,lepak,359
+train,tmv,Lepak_dataset (29).jpg,test,lepak,360
+train,tmv,Lepak_dataset (44).jpg,test,lepak,361
+train,tmv,TV3_7_IMG_6031.jpg,train,TV3,362
+train,tmv,TV6_11_IMG_6031.jpg,train,TV6,362
+train,tmv,Lepak_dataset (50).jpg,test,lepak,363
+train,tmv,TV3_7_IMG_6843.jpg,train,TV3,364
+train,tmv,TV6_11_IMG_6843.jpg,train,TV6,364
+train,tmv,TV3_7_IMG_9016.jpg,train,TV3,365
+train,tmv,TV6_11_IMG_9016.jpg,train,TV6,365
+train,tmv,TV3_7_IMG20210731112924.jpg,train,TV3,366
+train,tmv,TV6_11_IMG20210731112924.jpg,train,TV6,366
+train,tmv,Lepak_dataset (64).jpg,test,lepak,367
+train,tmv,TV3_7_IMG_6954.jpg,train,TV3,368
+train,tmv,TV6_11_IMG_6954.jpg,train,TV6,368
+train,tmv,TV3_7_IMG_7135.jpg,train,TV3,369
+train,tmv,TV6_11_IMG_7135.jpg,train,TV6,369
+train,tmv,TV3_7_IMG_8098.jpg,train,TV3,370
+train,tmv,TV6_11_IMG_8098.jpg,train,TV6,370
+train,tmv,Lepak_dataset (86).jpg,test,lepak,371
+train,tmv,Lepak_dataset (57).jpg,test,lepak,372
+train,tmv,TV3_7_IMG_6873.jpg,train,TV3,373
+train,tmv,TV6_11_IMG_6873.jpg,train,TV6,373
+train,tmv,TV3_7_IMG_7348.jpg,train,TV3,374
+train,tmv,TV6_11_IMG_7348.jpg,train,TV6,374
+train,tmv,Lepak_dataset (23).jpg,test,lepak,375
+train,tmv,Lepak_dataset (26).jpg,test,lepak,376
+train,tmv,Lepak_dataset (54).jpg,test,lepak,377
+train,tmv,TV3_7_IMG_7360.jpg,train,TV3,378
+train,tmv,TV6_11_IMG_7360.jpg,train,TV6,378
+train,tmv,Lepak_dataset (17).jpg,test,lepak,379
+train,tmv,Lepak_dataset (49).jpg,test,lepak,380
+train,tmv,Lepak_dataset (69).jpg,test,lepak,381
+train,tmv,TV3_7_IMG_7065.jpg,test,TV3,382
+train,tmv,TV6_11_IMG_7065.jpg,test,TV6,382
+train,tmv,Lepak_dataset (46).jpg,test,lepak,383
+train,tmv,TV3_7_IMG_7355.jpg,train,TV3,384
+train,tmv,TV6_11_IMG_7355.jpg,train,TV6,384
+train,tmv,Lepak_dataset (34).jpg,test,lepak,385
+train,tmv,TV3_7_IMG_6863.jpg,train,TV3,386
+train,tmv,TV6_11_IMG_6863.jpg,train,TV6,386
+train,tmv,TV3_7_IMG_7078.jpg,test,TV3,387
+train,tmv,TV6_11_IMG_7078.jpg,test,TV6,387
+train,tmv,TV3_7_IMG_6956.jpg,train,TV3,388
+train,tmv,TV6_11_IMG_6956.jpg,train,TV6,388
+train,tmv,TV3_7_IMG_6955.jpg,train,TV3,389
+train,tmv,TV6_11_IMG_6955.jpg,train,TV6,389
+train,tmv,Lepak_dataset (55).jpg,test,lepak,390
+train,tmv,Lepak_dataset (16).jpg,test,lepak,391
+train,tmv,TV3_7_IMG_7356.jpg,train,TV3,392
+train,tmv,TV6_11_IMG_7356.jpg,train,TV6,392
+train,tmv,TV3_7_IMG_6961.jpg,test,TV3,393
+train,tmv,TV6_11_IMG_6961.jpg,test,TV6,393
+train,tmv,TV3_7_IMG_7091.jpg,train,TV3,394
+train,tmv,TV6_11_IMG_7091.jpg,train,TV6,394
+train,tmv,Lepak_dataset (52).jpg,test,lepak,395
+train,tmv,Lepak_dataset (15).jpg,test,lepak,396
+train,tmv,Lepak_dataset (61).jpg,test,lepak,397
+train,tmv,Lepak_dataset (95).jpg,test,lepak,398
+train,tmv,Lepak_dataset (87).jpg,test,lepak,399
+train,tmv,Lepak_dataset (51).jpg,test,lepak,400
+train,tmv,Lepak_dataset (43).jpg,test,lepak,401
+train,tmv,Lepak_dataset (81).jpg,test,lepak,402
+train,tmv,Lepak_dataset (62).jpg,test,lepak,403
+train,tmv,Lepak_dataset (2).jpg,test,lepak,404
+train,tmv,TV3_7_IMG_7904.jpg,test,TV3,405
+train,tmv,TV6_11_IMG_7904.jpg,test,TV6,405
+train,tmv,Lepak_dataset (82).jpg,test,lepak,406
+train,tmv,Lepak_dataset (18).jpg,test,lepak,407
+train,tmv,Lepak_dataset (24).jpg,test,lepak,408
+train,tmv,Lepak_dataset (22).jpg,test,lepak,409
+train,tmv,TV3_7_IMG_7255.jpg,train,TV3,410
+train,tmv,TV6_11_IMG_7255.jpg,train,TV6,410
+train,tmv,Lepak_dataset (65).jpg,test,lepak,411
+train,tmv,Lepak_dataset (6).jpg,test,lepak,412
+train,tmv,TV3_7_IMG_6813.jpg,train,TV3,413
+train,tmv,TV6_11_IMG_6813.jpg,train,TV6,413
+train,tmv,Lepak_dataset (20).jpg,test,lepak,414
+train,tmv,TV3_7_IMG_7353.jpg,train,TV3,415
+train,tmv,TV6_11_IMG_7353.jpg,train,TV6,415
+train,tmv,TV3_7_IMG_2236.jpg,train,TV3,416
+train,tmv,TV6_11_IMG_2236.jpg,train,TV6,416
+train,tmv,TV3_7_IMG_2235.jpg,train,TV3,417
+train,tmv,TV6_11_IMG_2235.jpg,train,TV6,417
+train,tmv,IMG_20260822_142026_826.jpg,val,kamera_hp,418
+train,tmv,Lepak_dataset (71).jpg,test,lepak,419
+train,tmv,Lepak_dataset (93).jpg,test,lepak,420
+train,tmv,Lepak_dataset (53).jpg,test,lepak,421
+train,tmv,Lepak_dataset (3).jpg,test,lepak,422
+train,tmv,TV3_7_IMG_9261.jpg,train,TV3,423
+train,tmv,TV6_11_IMG_9261.jpg,train,TV6,423
+train,tmv,TV3_7_IMG_20210729_152332.jpg,train,TV3,424
+train,tmv,TV6_11_IMG_20210729_152332.jpg,train,TV6,424
+train,tmv,Lepak_dataset (73).jpg,test,lepak,425
+train,tmv,Lepak_dataset (7).jpg,test,lepak,426
+train,tmv,TV3_7_IMG_7346.jpg,train,TV3,427
+train,tmv,TV6_11_IMG_7346.jpg,train,TV6,427
+train,tmv,Lepak_dataset (10).jpg,test,lepak,428
+train,tmv,Lepak_dataset (85).jpg,test,lepak,429
+train,tmv,Lepak_dataset (41).jpg,test,lepak,430
+train,tmv,Lepak_dataset (35).jpg,test,lepak,431
+train,tmv,Lepak_dataset (77).jpg,test,lepak,432
+train,tmv,Lepak_dataset (79).jpg,test,lepak,433
+train,tmv,Lepak_dataset (58).jpg,test,lepak,434
+train,tmv,Lepak_dataset (19).jpg,test,lepak,435
+train,tmv,Lepak_dataset (1).jpg,test,lepak,436
+train,tmv,TV3_7_IMG_7641.jpg,train,TV3,437
+train,tmv,TV6_11_IMG_7641.jpg,train,TV6,437
+train,tmv,TV3_7_IMG_0378.jpg,val,TV3,438
+train,tmv,TV6_11_IMG_0378.jpg,val,TV6,438
+train,tmv,Lepak_dataset (70).jpg,test,lepak,439
+train,tmv,TV3_7_IMG_20210729_152826.jpg,train,TV3,440
+train,tmv,TV6_11_IMG_20210729_152826.jpg,train,TV6,440
+train,tmv,TV3_7_IMG_6455.jpg,train,TV3,441
+train,tmv,TV6_11_IMG_6455.jpg,train,TV6,441
+train,tmv,Lepak_dataset (67).jpg,test,lepak,442
+train,tmv,Lepak_dataset (36).jpg,test,lepak,443
+train,tmv,TV3_7_IMG_6710.jpg,train,TV3,444
+train,tmv,TV6_11_IMG_6710.jpg,train,TV6,444
+train,tmv,TV3_7_IMG_6445.jpg,train,TV3,445
+train,tmv,TV6_11_IMG_6445.jpg,train,TV6,445
+train,tmv,Lepak_dataset (11).jpg,test,lepak,446
+train,tmv,Lepak_dataset (8).jpg,test,lepak,447
+train,tmv,TV3_7_IMG_1596.jpg,train,TV3,448
+train,tmv,TV6_11_IMG_1596.jpg,train,TV6,448
+train,tmv,Lepak_dataset (25).jpg,test,lepak,449
+train,tmv,TV3_7_IMG_2249.jpg,val,TV3,450
+train,tmv,TV6_11_IMG_2249.jpg,val,TV6,450
+train,tmv,Lepak_dataset (33).jpg,test,lepak,451
+train,tmv,TV3_7_IMG_0373.jpg,train,TV3,452
+train,tmv,TV6_11_IMG_0373.jpg,train,TV6,452
+train,tmv,Lepak_dataset (89).jpg,test,lepak,453
+train,tmv,TV3_7_IMG_7357.jpg,train,TV3,454
+train,tmv,TV6_11_IMG_7357.jpg,train,TV6,454
+train,tmv,images_jpg.rf.aca9efe7c6de5f6913bdab62365bec0c.jpg,test,roboflow,455
+train,tmv,Lepak_dataset (78).jpg,test,lepak,456
+train,tmv,TV3_7_IMG_7133.jpg,train,TV3,457
+train,tmv,TV6_11_IMG_7133.jpg,train,TV6,457
+train,tmv,Lepak_dataset (84).jpg,test,lepak,458
+train,tmv,Lepak_dataset (14).jpg,test,lepak,459
+train,tmv,Lepak_dataset (27).jpg,test,lepak,460
+train,tmv,TV3_7_IMG_2216.jpg,val,TV3,461
+train,tmv,TV6_11_IMG_2216.jpg,val,TV6,461
+train,tmv,IMG_20260822_140929_218.jpg,val,kamera_hp,462
+train,tmv,IMG_20260822_140906_090.jpg,val,kamera_hp,463
+train,tmv,Lepak_dataset (80).jpg,test,lepak,464
+train,tmv,TV3_7_IMG_6729.jpg,train,TV3,465
+train,tmv,TV6_11_IMG_6729.jpg,train,TV6,465
+train,tmv,IMG_20260822_140902_021.jpg,val,kamera_hp,466
+train,tmv,TV3_7_IMG_7096.jpg,train,TV3,467
+train,tmv,TV6_11_IMG_7096.jpg,train,TV6,467
+train,tmv,Lepak_dataset (28).jpg,test,lepak,468
+train,tmv,TV3_7_IMG_6319.jpg,train,TV3,469
+train,tmv,TV6_11_IMG_6319.jpg,train,TV6,469
+train,tmv,TV3_7_IMG_1612.jpg,train,TV3,470
+train,tmv,TV6_11_IMG_1612.jpg,train,TV6,470
+train,tmv,Lepak_dataset (90).jpg,test,lepak,471
+train,tmv,TV3_7_IMG_6953.jpg,train,TV3,472
+train,tmv,TV6_11_IMG_6953.jpg,train,TV6,472
+train,tmv,Lepak_dataset (56).jpg,test,lepak,473
+train,tmv,TV3_7_IMG_7095.jpg,train,TV3,474
+train,tmv,TV6_11_IMG_7095.jpg,train,TV6,474
+train,tmv,TV3_7_IMG_7892.jpg,train,TV3,475
+train,tmv,TV6_11_IMG_7892.jpg,train,TV6,475
+train,wildfire,IMG_20260822_173849_405.jpg,test,kamera_hp,476
+train,wildfire,TV3_1_IMG_9360.jpg,train,TV3,477
+train,wildfire,TV6_1_IMG_9360.jpg,train,TV6,477
+train,wildfire,Lepak_datasetjpg (15).jpg,test,lepak,478
+train,wildfire,TV3_1_IMG_9367.jpg,val,TV3,479
+train,wildfire,TV6_1_IMG_9367.jpg,val,TV6,479
+train,wildfire,TV3_1_IMG_9345.jpg,train,TV3,480
+train,wildfire,TV6_1_IMG_9345.jpg,train,TV6,480
+train,wildfire,IMG_20260822_163810_449.jpg,test,kamera_hp,481
+train,wildfire,TV3_1_IMG_6760.jpg,train,TV3,482
+train,wildfire,TV6_5_IMG_6760.jpg,train,TV6,482
+train,wildfire,Lepak_datasetjpg (11).jpg,test,lepak,483
+train,wildfire,Lepak_datasetjpg (18).jpg,test,lepak,484
+train,wildfire,IMG_20260822_155553_895.jpg,test,kamera_hp,485
+train,wildfire,TV3_1_IMG_8818.jpg,test,TV3,486
+train,wildfire,TV6_4_IMG_8818.jpg,test,TV6,486
+train,wildfire,TV3_1_IMG_9371.jpg,train,TV3,487
+train,wildfire,TV6_1_IMG_9371.jpg,train,TV6,487
+train,wildfire,TV3_1_IMG_0917.jpg,train,TV3,488
+train,wildfire,TV6_3_IMG_0917.jpg,train,TV6,488
+train,wildfire,TV3_1_IMG_8801.jpg,test,TV3,489
+train,wildfire,TV6_1_IMG_8801.jpg,test,TV6,489
+train,wildfire,TV3_1_IMG_0124.jpg,train,TV3,490
+train,wildfire,TV6_3_IMG_0124.jpg,train,TV6,490
+train,wildfire,Lepak_datasetjpg (32).jpg,test,lepak,491
+train,wildfire,TV3_1_IMG_8799.jpg,test,TV3,492
+train,wildfire,TV6_1_IMG_8799.jpg,test,TV6,492
+train,wildfire,TV3_1_IMG_8782.jpg,val,TV3,493
+train,wildfire,TV6_1_IMG_8782.jpg,val,TV6,493
+train,wildfire,TV3_1_IMG_8977.jpg,test,TV3,494
+train,wildfire,TV6_2_IMG_8977.jpg,test,TV6,494
+train,wildfire,TV3_1_IMG_9460.jpg,train,TV3,495
+train,wildfire,TV6_2_IMG_9460.jpg,train,TV6,495
+train,wildfire,TV3_1_IMG_8812.jpg,train,TV3,496
+train,wildfire,TV6_4_IMG_8812.jpg,train,TV6,496
+train,wildfire,TV3_1_IMG_9756.jpg,train,TV3,497
+train,wildfire,TV6_2_IMG_9756.jpg,train,TV6,497
+train,wildfire,TV3_1_IMG_5033.jpg,train,TV3,498
+train,wildfire,TV6_4_IMG_5033.jpg,train,TV6,498
+train,wildfire,TV3_1_IMG_8784.jpg,train,TV3,499
+train,wildfire,TV6_4_IMG_8784.jpg,train,TV6,499
+train,wildfire,TV3_1_IMG_9432.jpg,train,TV3,500
+train,wildfire,TV6_1_IMG_9432.jpg,train,TV6,500
+train,wildfire,Lepak_datasetjpg (26).jpg,test,lepak,501
+train,wildfire,IMG_20260822_173911_646.jpg,test,kamera_hp,502
+train,wildfire,TV3_1_IMG_0119.jpg,train,TV3,503
+train,wildfire,TV6_5_IMG_0119.jpg,train,TV6,503
+train,wildfire,Lepak_datasetjpg (16).jpg,test,lepak,504
+train,wildfire,Lepak_datasetjpg (30).jpg,test,lepak,505
+train,wildfire,TV3_1_IMG_9070.jpg,test,TV3,506
+train,wildfire,TV6_3_IMG_9070.jpg,test,TV6,506
+train,wildfire,TV3_1_IMG_9412.jpg,train,TV3,507
+train,wildfire,TV6_2_IMG_9412.jpg,train,TV6,507
+train,wildfire,TV3_1_IMG_0923.jpg,train,TV3,508
+train,wildfire,TV6_2_IMG_0923.jpg,train,TV6,508
+train,wildfire,TV3_1_IMG_8807.jpg,train,TV3,509
+train,wildfire,TV6_4_IMG_8807.jpg,train,TV6,509
+train,wildfire,IMG_20260822_163457_157.jpg,test,kamera_hp,510
+train,wildfire,IMG_20260822_163221_305.jpg,test,kamera_hp,511
+train,wildfire,TV3_1_IMG_9353.jpg,test,TV3,512
+train,wildfire,TV6_1_IMG_9353.jpg,test,TV6,512
+train,wildfire,TV3_1_IMG_0199.jpg,train,TV3,513
+train,wildfire,TV6_3_IMG_0199.jpg,train,TV6,513
+train,wildfire,TV3_1_IMG_8819.jpg,train,TV3,514
+train,wildfire,TV6_4_IMG_8819.jpg,train,TV6,514
+train,wildfire,TV3_1_IMG_0036.jpg,val,TV3,515
+train,wildfire,TV6_5_IMG_0036.jpg,val,TV6,515
+train,wildfire,TV3_1_IMG_0919.jpg,val,TV3,516
+train,wildfire,TV6_2_IMG_0919.jpg,val,TV6,516
+train,wildfire,Lepak_datasetjpg (12).jpg,test,lepak,517
+train,wildfire,kunyadini_main__dcca2dcfe540cb08.jpg,test,lain,518
+train,wildfire,TV3_1_IMG_8410.jpg,val,TV3,519
+train,wildfire,TV6_2_IMG_8410.jpg,val,TV6,519
+train,wildfire,TV3_1_IMG_0197.jpg,train,TV3,520
+train,wildfire,TV6_3_IMG_0197.jpg,train,TV6,520
+train,wildfire,TV3_1_IMG_9396.jpg,train,TV3,521
+train,wildfire,TV6_2_IMG_9396.jpg,train,TV6,521
+train,wildfire,Lepak_datasetjpg (23).jpg,test,lepak,522
+train,wildfire,TV3_1_IMG_0326.jpg,val,TV3,523
+train,wildfire,TV6_5_IMG_0326.jpg,val,TV6,523
+train,wildfire,Lepak_datasetjpg (22).jpg,test,lepak,524
+train,wildfire,TV3_1_IMG_0365.jpg,train,TV3,525
+train,wildfire,TV6_5_IMG_0365.jpg,train,TV6,525
+train,wildfire,Lepak_datasetjpg (35).jpg,test,lepak,526
+train,wildfire,IMG_20260822_173859_711.jpg,test,kamera_hp,527
+train,wildfire,TV3_1_IMG_0362.jpg,train,TV3,528
+train,wildfire,TV6_2_IMG_0362.jpg,train,TV6,528
+train,wildfire,TV3_1_IMG_9363.jpg,train,TV3,529
+train,wildfire,TV6_2_IMG_9363.jpg,train,TV6,529
+train,wildfire,TV3_1_IMG_9465.jpg,train,TV3,530
+train,wildfire,TV6_1_IMG_9465.jpg,train,TV6,530
+train,wildfire,TV3_1_IMG_9965.jpg,train,TV3,531
+train,wildfire,TV6_3_IMG_9965.jpg,train,TV6,531
+train,wildfire,TV3_1_IMG_0769.jpg,train,TV3,532
+train,wildfire,TV6_3_IMG_0769.jpg,train,TV6,532
+train,wildfire,TV3_1_IMG_6516.jpg,train,TV3,533
+train,wildfire,TV6_5_IMG_6516.jpg,train,TV6,533
+train,wildfire,TV3_1_IMG_8205.jpg,train,TV3,534
+train,wildfire,TV6_2_IMG_8205.jpg,train,TV6,534
+train,wildfire,TV3_1_IMG_0038.jpg,train,TV3,535
+train,wildfire,TV6_4_IMG_0038.jpg,train,TV6,535
+train,wildfire,Lepak_datasetjpg (3).jpg,test,lepak,536
+train,wildfire,TV3_1_IMG_9348.jpg,val,TV3,537
+train,wildfire,TV6_1_IMG_9348.jpg,val,TV6,537
+train,wildfire,Lepak_datasetjpg (6).jpg,test,lepak,538
+train,wildfire,kunyadini_main__fea3edab0a44beb2.jpg,test,lain,539
+train,wildfire,kunyadini_main__0661793d070b228c.jpg,test,lain,540
+train,wildfire,IMG_20260822_172259_637.jpg,test,kamera_hp,541
+train,wildfire,TV3_1_IMG_8790.jpg,train,TV3,542
+train,wildfire,TV6_1_IMG_8790.jpg,train,TV6,542
+train,wildfire,TV3_1_IMG_0397.jpg,train,TV3,543
+train,wildfire,TV6_5_IMG_0397.jpg,train,TV6,543
+train,wildfire,TV3_1_IMG_8811.jpg,train,TV3,544
+train,wildfire,TV6_4_IMG_8811.jpg,train,TV6,544
+train,wildfire,IMG_20260822_163234_184.jpg,test,kamera_hp,545
+train,wildfire,IMG_20260822_173857_290.jpg,test,kamera_hp,546
+train,wildfire,TV3_1_IMG_0325.jpg,train,TV3,547
+train,wildfire,TV6_5_IMG_0325.jpg,train,TV6,547
+train,wildfire,TV3_1_IMG_8808.jpg,train,TV3,548
+train,wildfire,TV6_4_IMG_8808.jpg,train,TV6,548
+train,wildfire,Lepak_datasetjpg (24).jpg,test,lepak,549
+train,wildfire,Lepak_datasetjpg (29).jpg,test,lepak,550
+train,wildfire,TV3_1_IMG_0200.jpg,train,TV3,551
+train,wildfire,TV6_3_IMG_0200.jpg,train,TV6,551
+train,wildfire,TV3_1_IMG_9202.jpg,train,TV3,552
+train,wildfire,TV6_2_IMG_9202.jpg,train,TV6,552
+train,wildfire,TV3_1_IMG_6900.jpg,train,TV3,553
+train,wildfire,TV6_5_IMG_6900.jpg,train,TV6,553
+train,wildfire,TV3_1_IMG_9008.jpg,train,TV3,554
+train,wildfire,TV6_3_IMG_9008.jpg,train,TV6,554
+train,wildfire,TV3_1_IMG_9344.jpg,train,TV3,555
+train,wildfire,TV6_1_IMG_9344.jpg,train,TV6,555
+train,wildfire,TV3_1_IMG_0121.jpg,train,TV3,556
+train,wildfire,TV6_5_IMG_0121.jpg,train,TV6,556
+train,wildfire,TV3_1_IMG_9362.jpg,train,TV3,557
+train,wildfire,TV6_2_IMG_9362.jpg,train,TV6,557
+train,wildfire,TV3_1_IMG_0042.jpg,train,TV3,558
+train,wildfire,TV6_3_IMG_0042.jpg,train,TV6,558
+train,wildfire,Lepak_datasetjpg (25).jpg,test,lepak,559
+train,wildfire,TV3_1_IMG_0367.jpg,test,TV3,560
+train,wildfire,TV6_5_IMG_0367.jpg,test,TV6,560
+train,wildfire,Lepak_datasetjpg (17).jpg,test,lepak,561
+train,wildfire,TV3_1_IMG_6746.jpg,train,TV3,562
+train,wildfire,TV6_5_IMG_6746.jpg,train,TV6,562
+train,wildfire,TV3_1_IMG_0202.jpg,train,TV3,563
+train,wildfire,TV6_2_IMG_0202.jpg,train,TV6,563
+train,wildfire,Lepak_datasetjpg (19).jpg,test,lepak,564
+train,wildfire,TV3_1_IMG_0407.jpg,train,TV3,565
+train,wildfire,TV6_1_IMG_0407.jpg,train,TV6,565
+train,wildfire,TV3_1_IMG_9458.jpg,train,TV3,566
+train,wildfire,TV6_1_IMG_9458.jpg,train,TV6,566
+train,wildfire,Lepak_datasetjpg (27).jpg,test,lepak,567
+train,wildfire,TV3_1_IMG_9377.jpg,train,TV3,568
+train,wildfire,TV6_1_IMG_9377.jpg,train,TV6,568
+train,wildfire,TV3_1_IMG_8628.jpg,train,TV3,569
+train,wildfire,TV6_2_IMG_8628.jpg,train,TV6,569
+train,wildfire,TV3_1_IMG_0918.jpg,train,TV3,570
+train,wildfire,TV6_2_IMG_0918.jpg,train,TV6,570
+train,wildfire,TV3_1_IMG_0198.jpg,val,TV3,571
+train,wildfire,TV6_3_IMG_0198.jpg,val,TV6,571
+train,wildfire,TV3_1_IMG_8204.jpg,train,TV3,572
+train,wildfire,TV6_2_IMG_8204.jpg,train,TV6,572
+train,wildfire,TV3_1_IMG_6087.jpg,train,TV3,573
+train,wildfire,TV6_5_IMG_6087.jpg,train,TV6,573
+train,wildfire,kunyadini_main__bd3e8c5764e9ec5f.jpg,test,lain,574
+val,brown_spot,TV3_2_IMG_1550.jpg,train,TV3,575
+val,brown_spot,TV6_6_IMG_1550.jpg,train,TV6,575
+val,brown_spot,IMG_20260822_141026_368.jpg,test,kamera_hp,576
+val,brown_spot,TV3_2_IMG_0681.jpg,train,TV3,577
+val,brown_spot,TV6_6_IMG_0681.jpg,train,TV6,577
+val,brown_spot,IMG_20260822_141910_605.jpg,val,kamera_hp,578
+val,brown_spot,IMG_20260822_140720_196.jpg,val,kamera_hp,579
+val,brown_spot,Lepak_dataset (1).jpg,test,lepak,580
+val,brown_spot,IMG_20260822_155637_605.jpg,test,kamera_hp,581
+val,brown_spot,TV3_2_IMG_1239.jpg,train,TV3,582
+val,brown_spot,TV6_6_IMG_1239.jpg,train,TV6,582
+val,brown_spot,TV3_2_IMG_0236.jpg,train,TV3,583
+val,brown_spot,TV6_6_IMG_0236.jpg,train,TV6,583
+val,brown_spot,Lepak_dataset (13).jpg,test,lepak,584
+val,brown_spot,IMG_20260822_141837_505.jpg,val,kamera_hp,585
+val,brown_spot,TV3_2_IMG_1579.jpg,train,TV3,586
+val,brown_spot,TV6_6_IMG_1579.jpg,train,TV6,586
+val,brown_spot,TV3_2_IMG_0989.jpg,test,TV3,587
+val,brown_spot,TV6_6_IMG_0989.jpg,test,TV6,587
+val,brown_spot,TV3_2_IMG_0959.jpg,train,TV3,588
+val,brown_spot,TV6_6_IMG_0959.jpg,train,TV6,588
+val,brown_spot,arth_solanki_extra__4727a11c18b51ac7.jpg,test,lain,589
+val,cmv,Lepak_dataset (9).jpg,test,lepak,590
+val,cmv,Lepak_dataset (13).jpg,test,lepak,591
+val,cmv,TV3_8_IMG_9130.jpg,train,TV3,592
+val,cmv,TV6_12_IMG_9130.jpg,train,TV6,592
+val,cmv,TV3_8_IMG_8919.jpg,train,TV3,593
+val,cmv,TV6_12_IMG_8919.jpg,train,TV6,593
+val,cmv,Lepak_dataset (11).jpg,test,lepak,594
+val,cmv,Lepak_dataset (33).jpg,test,lepak,595
+val,cmv,TV3_8_IMG_8268.jpg,train,TV3,596
+val,cmv,TV6_12_IMG_8268.jpg,train,TV6,596
+val,cmv,TV3_8_IMG_8670.jpg,test,TV3,597
+val,cmv,TV6_12_IMG_8670.jpg,test,TV6,597
+val,cmv,TV3_8_IMG_8920.jpg,train,TV3,598
+val,cmv,TV6_12_IMG_8920.jpg,train,TV6,598
+val,cmv,TV3_8_IMG_0153.jpg,train,TV3,599
+val,cmv,TV6_12_IMG_0153.jpg,train,TV6,599
+val,cmv,Lepak_dataset (4).jpg,test,lepak,600
+val,cmv,TV3_8_IMG_0265.jpg,train,TV3,601
+val,cmv,TV6_12_IMG_0265.jpg,train,TV6,601
+val,cmv,TV3_8_IMG_9691.jpg,train,TV3,602
+val,cmv,TV6_12_IMG_9691.jpg,train,TV6,602
+val,cmv,TV3_8_IMG_9716.jpg,train,TV3,603
+val,cmv,TV6_12_IMG_9716.jpg,train,TV6,603
+val,cmv,Lepak_dataset (35).jpg,test,lepak,604
+val,frog_eye,TV3_3_IMG_0056.jpg,train,TV3,605
+val,frog_eye,TV6_7_IMG_0056.jpg,train,TV6,605
+val,frog_eye,Lepak_dataset (46).jpg,test,lepak,606
+val,frog_eye,Lepak_dataset (31).jpg,test,lepak,607
+val,frog_eye,TV3_3_IMG_0669.jpg,train,TV3,608
+val,frog_eye,TV6_7_IMG_0669.jpg,train,TV6,608
+val,frog_eye,180614tb_jpg.rf.d896c89d9916ddc8d49bbab22005cdf5.jpg,test,roboflow,609
+val,frog_eye,Lepak_dataset (48).jpg,test,lepak,610
+val,frog_eye,Lepak_dataset (10).jpg,test,lepak,611
+val,frog_eye,TV3_3_IMG_9010.jpg,train,TV3,612
+val,frog_eye,TV6_7_IMG_9010.jpg,train,TV6,612
+val,frog_eye,TV3_3_IMG_8117.jpg,train,TV3,613
+val,frog_eye,TV6_7_IMG_8117.jpg,train,TV6,613
+val,frog_eye,TV3_3_IMG_8297.jpg,train,TV3,614
+val,frog_eye,TV6_7_IMG_8297.jpg,train,TV6,614
+val,frog_eye,Lepak_dataset (53).jpg,test,lepak,615
+val,frog_eye,Lepak_dataset (4).jpg,test,lepak,616
+val,frog_eye,Lepak_dataset (57).jpg,test,lepak,617
+val,frog_eye,Lepak_dataset (18).jpg,test,lepak,618
+val,frog_eye,TV3_3_IMG_9279.jpg,train,TV3,619
+val,frog_eye,TV6_7_IMG_9279.jpg,train,TV6,619
+val,healthy,IMG_20260822_142351_633.jpg,val,kamera_hp,620
+val,healthy,TV3_16_IMG_0376.jpg,train,TV3,621
+val,healthy,TV6_20_IMG_0376.jpg,train,TV6,621
+val,healthy,Lepak_dataset (71).jpg,test,lepak,622
+val,healthy,IMG_20260822_142451_112.jpg,val,kamera_hp,623
+val,healthy,Lepak_dataset (38).jpg,test,lepak,624
+val,healthy,Lepak_dataset (59).jpg,test,lepak,625
+val,healthy,Lepak_dataset (57).jpg,test,lepak,626
+val,healthy,Lepak_dataset (84).jpg,test,lepak,627
+val,healthy,TV3_16_IMG_1592.jpg,train,TV3,628
+val,healthy,TV6_20_IMG_1592.jpg,train,TV6,628
+val,healthy,Lepak_dataset (21).jpg,test,lepak,629
+val,healthy,Lepak_dataset (20).jpg,test,lepak,630
+val,healthy,TV3_16_IMG_0377.jpg,train,TV3,631
+val,healthy,TV6_20_IMG_0377.jpg,train,TV6,631
+val,healthy,Lepak_dataset (17).jpg,test,lepak,632
+val,healthy,TV3_16_IMG_1255.jpg,train,TV3,633
+val,healthy,TV6_20_IMG_1255.jpg,train,TV6,633
+val,healthy,TV3_16_IMG_0545.jpg,train,TV3,634
+val,healthy,TV6_20_IMG_0545.jpg,train,TV6,634
+val,tmv,Lepak_dataset (9).jpg,test,lepak,635
+val,tmv,Lepak_dataset (91).jpg,test,lepak,636
+val,tmv,Lepak_dataset (31).jpg,test,lepak,637
+val,tmv,Lepak_dataset (92).jpg,test,lepak,638
+val,tmv,TV3_7_IMG_7256.jpg,train,TV3,639
+val,tmv,TV6_11_IMG_7256.jpg,train,TV6,639
+val,tmv,Lepak_dataset (47).jpg,test,lepak,640
+val,tmv,Lepak_dataset (39).jpg,test,lepak,641
+val,tmv,TV3_7_IMG_7028.jpg,train,TV3,642
+val,tmv,Lepak_dataset (30).jpg,test,lepak,643
+val,tmv,TV3_7_IMG_1634.jpg,val,TV3,644
+val,tmv,TV6_11_IMG_1634.jpg,val,TV6,644
+val,tmv,Lepak_dataset (21).jpg,test,lepak,645
+val,tmv,Lepak_dataset (66).jpg,test,lepak,646
+val,tmv,TV3_7_IMG_1624.jpg,train,TV3,647
+val,tmv,TV6_11_IMG_1624.jpg,train,TV6,647
+val,tmv,TV3_7_IMG_7043.jpg,train,TV3,648
+val,tmv,TV6_11_IMG_7043.jpg,train,TV6,648
+val,tmv,TV3_7_IMG_7352.jpg,val,TV3,649
+val,tmv,TV6_11_IMG_7352.jpg,val,TV6,649
+val,wildfire,TV3_1_IMG_9441.jpg,test,TV3,650
+val,wildfire,TV6_1_IMG_9441.jpg,test,TV6,650
+val,wildfire,TV3_1_IMG_0361.jpg,train,TV3,651
+val,wildfire,TV6_2_IMG_0361.jpg,train,TV6,651
+val,wildfire,IMG_20260822_163751_116.jpg,test,kamera_hp,652
+val,wildfire,Lepak_datasetjpg (21).jpg,test,lepak,653
+val,wildfire,TV3_1_IMG_5034.jpg,train,TV3,654
+val,wildfire,TV6_4_IMG_5034.jpg,train,TV6,654
+val,wildfire,TV3_1_IMG_9025.jpg,train,TV3,655
+val,wildfire,TV6_3_IMG_9025.jpg,train,TV6,655
+val,wildfire,TV3_1_IMG_8800.jpg,train,TV3,656
+val,wildfire,TV6_1_IMG_8800.jpg,train,TV6,656
+val,wildfire,Lepak_datasetjpg (20).jpg,test,lepak,657
+val,wildfire,TV3_1_IMG_0037.jpg,train,TV3,658
+val,wildfire,TV6_5_IMG_0037.jpg,train,TV6,658
+val,wildfire,TV3_1_IMG_6467.jpg,test,TV3,659
+val,wildfire,TV6_5_IMG_6467.jpg,test,TV6,659
+val,wildfire,IMG_20260822_163229_392.jpg,test,kamera_hp,660
+val,wildfire,TV3_1_IMG_8803.jpg,train,TV3,661
+val,wildfire,TV6_4_IMG_8803.jpg,train,TV6,661
+val,wildfire,TV3_1_IMG_8947.jpg,val,TV3,662
+val,wildfire,TV6_1_IMG_8947.jpg,val,TV6,662
+val,wildfire,Lepak_datasetjpg (2).jpg,test,lepak,663
+val,wildfire,TV3_1_IMG_8810.jpg,train,TV3,664
+val,wildfire,TV6_4_IMG_8810.jpg,train,TV6,664
+test,brown_spot,Lepak_dataset (9).jpg,test,lepak,665
+test,brown_spot,IMG_20260822_162619_001.jpg,test,kamera_hp,666
+test,brown_spot,TV3_2_IMG_1395.jpg,test,TV3,667
+test,brown_spot,TV6_6_IMG_1395.jpg,test,TV6,667
+test,brown_spot,arth_solanki_extra__453f5905262db2ed.jpg,test,lain,668
+test,brown_spot,IMG_20260822_141433_147.jpg,val,kamera_hp,669
+test,brown_spot,IMG_20260822_141939_065.jpg,val,kamera_hp,670
+test,brown_spot,TV3_2_IMG_0879.jpg,train,TV3,671
+test,brown_spot,TV6_6_IMG_0879.jpg,train,TV6,671
+test,brown_spot,TV3_2_IMG_1817.jpg,train,TV3,672
+test,brown_spot,TV6_6_IMG_1817.jpg,train,TV6,672
+test,brown_spot,IMG_20260822_141822_282.jpg,val,kamera_hp,673
+test,brown_spot,TV3_2_IMG_1062.jpg,test,TV3,674
+test,brown_spot,TV6_6_IMG_1062.jpg,test,TV6,674
+test,brown_spot,Lepak_dataset (4).jpg,test,lepak,675
+test,brown_spot,TV3_2_IMG_8551.jpg,train,TV3,676
+test,brown_spot,TV6_6_IMG_8551.jpg,train,TV6,676
+test,brown_spot,TV3_2_IMG_1500.jpg,train,TV3,677
+test,brown_spot,TV6_6_IMG_1500.jpg,train,TV6,677
+test,brown_spot,IMG_20260822_162211_904.jpg,test,kamera_hp,678
+test,brown_spot,TV3_2_IMG_0666.jpg,train,TV3,679
+test,brown_spot,TV6_6_IMG_0666.jpg,train,TV6,679
+test,brown_spot,TV3_2_IMG_1541.jpg,train,TV3,680
+test,brown_spot,TV6_6_IMG_1541.jpg,train,TV6,680
+test,brown_spot,IMG_20260822_164005_363.jpg,test,kamera_hp,681
+test,brown_spot,TV3_2_IMG_0960.jpg,train,TV3,682
+test,brown_spot,TV6_6_IMG_0960.jpg,train,TV6,682
+test,brown_spot,Lepak_dataset (5).jpg,test,lepak,683
+test,brown_spot,IMG_20260822_161307_703.jpg,test,kamera_hp,684
+test,cmv,Lepak_dataset (7).jpg,test,lepak,685
+test,cmv,TV3_8_IMG_9078.jpg,train,TV3,686
+test,cmv,TV6_12_IMG_9078.jpg,train,TV6,686
+test,cmv,Lepak_dataset (28).jpg,test,lepak,687
+test,cmv,Lepak_dataset (31).jpg,test,lepak,688
+test,cmv,TV3_8_IMG_1153.jpg,train,TV3,689
+test,cmv,TV6_12_IMG_1153.jpg,train,TV6,689
+test,cmv,TV3_8_IMG_9135.jpg,train,TV3,690
+test,cmv,TV6_12_IMG_9135.jpg,train,TV6,690
+test,cmv,TV3_8_IMG_0169.jpg,train,TV3,691
+test,cmv,TV6_12_IMG_0169.jpg,train,TV6,691
+test,cmv,TV3_8_IMG_0148.jpg,train,TV3,692
+test,cmv,TV6_12_IMG_0148.jpg,train,TV6,692
+test,cmv,Lepak_dataset (5).jpg,test,lepak,693
+test,cmv,TV3_8_IMG_1141.jpg,test,TV3,694
+test,cmv,TV6_12_IMG_1141.jpg,test,TV6,694
+test,cmv,Lepak_dataset (2).jpg,test,lepak,695
+test,cmv,Lepak_dataset (22).jpg,test,lepak,696
+test,cmv,Lepak_dataset (3).jpg,test,lepak,697
+test,cmv,TV3_8_IMG_9144.jpg,train,TV3,698
+test,cmv,TV6_12_IMG_9144.jpg,train,TV6,698
+test,cmv,TV3_8_IMG_0429.jpg,train,TV3,699
+test,cmv,TV6_12_IMG_0429.jpg,train,TV6,699
+test,cmv,TV3_8_IMG_8271.jpg,val,TV3,700
+test,cmv,TV6_12_IMG_8271.jpg,val,TV6,700
+test,cmv,Lepak_dataset (30).jpg,test,lepak,701
+test,cmv,TV3_8_IMG_8887.jpg,train,TV3,702
+test,cmv,TV6_12_IMG_8887.jpg,train,TV6,702
+test,cmv,TV3_8_IMG_8294.jpg,train,TV3,703
+test,cmv,TV6_12_IMG_8294.jpg,train,TV6,703
+test,cmv,TV3_8_IMG_8637.jpg,test,TV3,704
+test,cmv,TV6_12_IMG_8637.jpg,test,TV6,704
+test,frog_eye,TV3_3_IMG_1662.jpg,test,TV3,705
+test,frog_eye,TV6_7_IMG_1662.jpg,test,TV6,705
+test,frog_eye,TV3_3_IMG_0621.jpg,train,TV3,706
+test,frog_eye,TV6_7_IMG_0621.jpg,train,TV6,706
+test,frog_eye,TV3_3_IMG_9280.jpg,val,TV3,707
+test,frog_eye,TV6_7_IMG_9280.jpg,val,TV6,707
+test,frog_eye,TV3_3_IMG_1731.jpg,test,TV3,708
+test,frog_eye,TV6_7_IMG_1731.jpg,test,TV6,708
+test,frog_eye,TV3_3_IMG_0210.jpg,train,TV3,709
+test,frog_eye,TV6_7_IMG_0210.jpg,train,TV6,709
+test,frog_eye,Lepak_dataset (61).jpg,test,lepak,710
+test,frog_eye,TV3_3_IMG_1393.jpg,train,TV3,711
+test,frog_eye,TV6_7_IMG_1393.jpg,train,TV6,711
+test,frog_eye,Lepak_dataset (52).jpg,test,lepak,712
+test,frog_eye,Lepak_dataset (47).jpg,test,lepak,713
+test,frog_eye,Lepak_dataset (42).jpg,test,lepak,714
+test,frog_eye,Lepak_dataset (12).jpg,test,lepak,715
+test,frog_eye,Lepak_dataset (11).jpg,test,lepak,716
+test,frog_eye,TV3_3_IMG_8391.jpg,train,TV3,717
+test,frog_eye,TV6_7_IMG_8391.jpg,train,TV6,717
+test,frog_eye,Lepak_dataset (60).jpg,test,lepak,718
+test,frog_eye,TV3_3_IMG_8116.jpg,val,TV3,719
+test,frog_eye,TV6_7_IMG_8116.jpg,val,TV6,719
+test,frog_eye,Lepak_dataset (35).jpg,test,lepak,720
+test,frog_eye,Lepak_dataset (59).jpg,test,lepak,721
+test,frog_eye,Zachariah-Hansen2_jpg.rf.65f1cdee598381ec1a80f5b37091ff47.jpg,test,roboflow,722
+test,frog_eye,Lepak_dataset (62).jpg,test,lepak,723
+test,frog_eye,TV3_3_IMG_8285.jpg,train,TV3,724
+test,frog_eye,TV6_7_IMG_8285.jpg,train,TV6,724
+test,healthy,Lepak_dataset (23).jpg,test,lepak,725
+test,healthy,Lepak_dataset (28).jpg,test,lepak,726
+test,healthy,IMG_20260822_142404_324.jpg,val,kamera_hp,727
+test,healthy,Lepak_dataset (8).jpg,test,lepak,728
+test,healthy,healthy-30-_jpg.rf.0c1da22e6008f07137fe748fdb639f9c.jpg,test,roboflow,729
+test,healthy,healthy-32-_jpeg_jpg.rf.16cc3578149da4eaa1aa2e747e2ac9f7.jpg,test,roboflow,729
+test,healthy,Lepak_dataset (27).jpg,test,lepak,730
+test,healthy,IMG_20260822_142500_388.jpg,val,kamera_hp,731
+test,healthy,TV3_16_IMG_1453.jpg,train,TV3,732
+test,healthy,TV6_20_IMG_1453.jpg,train,TV6,732
+test,healthy,TV3_16_IMG_0349.jpg,train,TV3,733
+test,healthy,TV6_20_IMG_0349.jpg,train,TV6,733
+test,healthy,Lepak_dataset (66).jpg,test,lepak,734
+test,healthy,TV3_16_IMG_0381.jpg,train,TV3,735
+test,healthy,TV6_20_IMG_0381.jpg,train,TV6,735
+test,healthy,TV3_16_IMG_1250.jpg,train,TV3,736
+test,healthy,TV6_20_IMG_1250.jpg,train,TV6,736
+test,healthy,TV3_16_IMG_0415.jpg,train,TV3,737
+test,healthy,TV6_20_IMG_0415.jpg,train,TV6,737
+test,healthy,Lepak_dataset (4).jpg,test,lepak,738
+test,healthy,Lepak_dataset (61).jpg,test,lepak,739
+test,healthy,Lepak_dataset (37).jpg,test,lepak,740
+test,healthy,TV3_16_IMG_0760.jpg,train,TV3,741
+test,healthy,TV6_20_IMG_0760.jpg,train,TV6,741
+test,healthy,Lepak_dataset (70).jpg,test,lepak,742
+test,healthy,IMG_20260822_142434_875.jpg,val,kamera_hp,743
+test,healthy,Lepak_dataset (5).jpg,test,lepak,744
+test,tmv,Lepak_dataset (38).jpg,test,lepak,745
+test,tmv,Lepak_dataset (5).jpg,test,lepak,746
+test,tmv,TV3_7_IMG_6952.jpg,train,TV3,747
+test,tmv,TV6_11_IMG_6952.jpg,train,TV6,747
+test,tmv,Lepak_dataset (94).jpg,test,lepak,748
+test,tmv,Lepak_dataset (45).jpg,test,lepak,749
+test,tmv,TV3_7_IMG_7094.jpg,train,TV3,750
+test,tmv,TV6_11_IMG_7094.jpg,train,TV6,750
+test,tmv,TV3_7_IMG_9037.jpg,val,TV3,751
+test,tmv,TV6_11_IMG_9037.jpg,val,TV6,751
+test,tmv,Lepak_dataset (32).jpg,test,lepak,752
+test,tmv,Lepak_dataset (12).jpg,test,lepak,753
+test,tmv,Lepak_dataset (76).jpg,test,lepak,754
+test,tmv,TV3_7_IMG_7044.jpg,test,TV3,755
+test,tmv,TV6_11_IMG_7044.jpg,test,TV6,755
+test,tmv,TV3_7_IMG_6508.jpg,val,TV3,756
+test,tmv,TV6_11_IMG_6508.jpg,val,TV6,756
+test,tmv,TV3_7_IMG_6518.jpg,test,TV3,757
+test,tmv,TV6_11_IMG_6518.jpg,test,TV6,757
+test,tmv,Lepak_dataset (40).jpg,test,lepak,758
+test,tmv,Lepak_dataset (37).jpg,test,lepak,759
+test,tmv,Lepak_dataset (88).jpg,test,lepak,760
+test,tmv,TV3_7_IMG20210719155120.jpg,train,TV3,761
+test,tmv,TV6_11_IMG20210719155120.jpg,train,TV6,761
+test,tmv,TV3_7_IMG_7323.jpg,train,TV3,762
+test,tmv,TV6_11_IMG_7323.jpg,train,TV6,762
+test,tmv,Lepak_dataset (83).jpg,test,lepak,763
+test,tmv,IMG_20260822_140915_237.jpg,val,kamera_hp,764
+test,wildfire,TV3_1_IMG_0368.jpg,train,TV3,765
+test,wildfire,TV6_5_IMG_0368.jpg,train,TV6,765
+test,wildfire,TV3_1_IMG_9440.jpg,train,TV3,766
+test,wildfire,TV6_2_IMG_9440.jpg,train,TV6,766
+test,wildfire,TV3_1_IMG_8822.jpg,train,TV3,767
+test,wildfire,TV6_4_IMG_8822.jpg,train,TV6,767
+test,wildfire,IMG_20260822_163442_124.jpg,test,kamera_hp,768
+test,wildfire,Lepak_datasetjpg (13).jpg,test,lepak,769
+test,wildfire,TV3_1_IMG_9493.jpg,train,TV3,770
+test,wildfire,TV6_2_IMG_9493.jpg,train,TV6,770
+test,wildfire,TV3_1_IMG_2258.jpg,train,TV3,771
+test,wildfire,TV6_2_IMG_2258.jpg,train,TV6,771
+test,wildfire,TV3_1_IMG_8207.jpg,train,TV3,772
+test,wildfire,TV6_2_IMG_8207.jpg,train,TV6,772
+test,wildfire,kunyadini_main__cc32f01658eb16b8.jpg,test,lain,773
+test,wildfire,IMG_20260822_163947_611.jpg,test,kamera_hp,774
+test,wildfire,TV3_1_IMG_9451.jpg,train,TV3,775
+test,wildfire,TV6_2_IMG_9451.jpg,train,TV6,775
+test,wildfire,TV3_1_IMG_0035.jpg,train,TV3,776
+test,wildfire,TV6_5_IMG_0035.jpg,train,TV6,776
+test,wildfire,TV3_1_IMG_9428.jpg,train,TV3,777
+test,wildfire,TV6_1_IMG_9428.jpg,train,TV6,777
+test,wildfire,TV3_1_IMG_0068.jpg,train,TV3,778
+test,wildfire,TV6_3_IMG_0068.jpg,train,TV6,778
+test,wildfire,Lepak_datasetjpg (4).jpg,test,lepak,779
+test,wildfire,TV3_1_IMG_9455.jpg,train,TV3,780
+test,wildfire,TV6_1_IMG_9455.jpg,train,TV6,780
+test,wildfire,TV3_1_IMG_8817.jpg,train,TV3,781
+test,wildfire,TV6_4_IMG_8817.jpg,train,TV6,781
+test,wildfire,Lepak_datasetjpg (28).jpg,test,lepak,782
+test,wildfire,TV3_1_IMG_9370.jpg,train,TV3,783
+test,wildfire,TV6_2_IMG_9370.jpg,train,TV6,783
+test,wildfire,Lepak_datasetjpg (5).jpg,test,lepak,784
+DIBUANG,brown_spot,Lepak_dataset (3).jpg,test,lepak,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.0d370be1ff72ecbdbbdea6edcb75da53.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.128c5f02d9a5dc6446b2951737c2b186.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.150e4a4fb11e6f2664035ffa01c867c2.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.3180cee02e6404a1fba652c81279e911.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.492a5519aba64d4fb95760f5cbb869b1.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.63a5e6014ebdad339ec366c41009f732.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.6f6c7177f82d0e388a51081953c4c457.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.72eb8b06d4d76e40dfdf7cce5e12f872.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.7e3c8c1d1f69e36462cc82f21749dec2.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.827874414a1a1cfcf0dbb7d1adb9f6e1.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.82c141159dc272b7940f978337d09da5.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.8308ee6762a7e6d13817e272248c3a92.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.9cb8edcc734c908b6d01e6cb3c9402f5.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.af2624143a90ab3ab3c3577fd0862c03.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.c14c17be5bd3a1439bcd948b52ac5a13.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.c5883c7690e9dcce37a6139ebb507e3f.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.e5bf08eb90ca61e345e51462bf1c26d4.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.e7770b0d7b964c492b5f6cb2a2ad448c.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.f2cffcd8a813a39ec0fb3935b60317dc.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.f3e297105c82952233240c9d128ea87e.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.f5f2b07a6ad7a2d9ae7ee109c74176e5.jpg,test,roboflow,
+DIBUANG,brown_spot,Brown_Spot_3_Large_9jOnKmI_jpg.rf.fe7de14a0a8c3a1706d6e65e8e40e7ce.jpg,test,roboflow,
+DIBUANG,brown_spot,bugwood-1235160_jpg.rf.549a57bfa18f92daf0e25dce8397b445.jpg,test,roboflow,
+DIBUANG,frog_eye,4211_jpg.rf.5266312cc296399c342dd5f8a0a348e1.jpg,test,roboflow,
+DIBUANG,frog_eye,arth_solanki_extra__9475bce652113fc8.jpg,test,lain,
+DIBUANG,frog_eye,tabac245_jpg.rf.0376a531a730041190432dc4fa7afb81.jpg,test,roboflow,
+DIBUANG,frog_eye,tabac245_jpg.rf.29f91a652d51a0aaf6c29dd0c1dbb66a.jpg,test,roboflow,
+DIBUANG,frog_eye,tabac245_jpg.rf.b6b50dff428560e828d41e5bfc833d0c.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.04caa39863325f838816230c21fc5a11.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.06daed936f085d71f230cf013b7de7db.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.073ceed410eeadb706916f1363b82aa6.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.220010d35dde70e1e83fb809f5bf6165.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.25234a14e538837fb940691f4763c447.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.33b59dcde3294621fed537f24518f32a.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.3770b8df21ee195fa96552828c61de31.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.4032985349ed7952b62f45c3b4c2f100.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.4677cd341840bdcedae9a9f7b7a1bc7d.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.474be1954e728e3a74715d0604ab0386.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.4eabe69612c9c4b786ef349c8d1b8d70.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.57b5c8b6a3a7fdf2a10f681113d83598.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.5da40e48ca0a64f9313a980ea748cf74.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.601226eff8d702425a5e1223ae20b588.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.64b41302f78d1854c6abffbdc5042783.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.6896434a7272753babca6d40e4ee087d.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.692caee3e60755ec71305108b42c5178.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.735393cba3f57946f9264e3a9236c123.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.75bb611766669d72a7a9ea560dcef26b.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.85305ab8b499a45cc9f0a4115394102c.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.8aa10fb106c041674909c09b83c1553c.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.96c61270a0ef60951a574452a2ec0cef.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.975aa1ecd4bd2189b53b3138f6668d05.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.9a8821be08670d8613001ade37a752a6.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.9d9e52e4b655b69801e69ca79bd14cf4.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.9f9f573624c2c10c62d76646a38d5017.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.b0553de761193d8ef6af340336f535ca.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.b1245ac151408a1e3294f63f7280bc88.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.b333d8a80b444834362a12cc081ad49e.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.b4bb8226e4783ccc30fd218375a52cd1.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.c662742340e7d134c70802bdaa023128.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.ca33283850dc17a41ad56535ce240b7a.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.cf876f22082a60041d4867686a252455.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.dd44f5abbbe3dcd34f5717a127fb4354.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.f181f1b6e69f8e0c68fef576175ef1c2.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.f21161351fc161708aaa4f0ff66c10ab.jpg,test,roboflow,
+DIBUANG,frog_eye,Early_FLS_jpg.rf.f805a502f14e213f2581b2d19d903267.jpg,test,roboflow,
+DIBUANG,frog_eye,Zachariah-Hansen2_jpg.rf.7bc44167cce0b56396e23d1455b12444.jpg,test,roboflow,
+DIBUANG,frog_eye,Zachariah-Hansen2_jpg.rf.c876945da8484af63ab882166d607177.jpg,test,roboflow,
+DIBUANG,frog_eye,Zachariah-Hansen2_jpg.rf.f89873656803c27d5603fe2709046169.jpg,test,roboflow,
+DIBUANG,healthy,healthy-29-_jpg.rf.17d02685a8fe57f45b905ff9f5c125db.jpg,test,roboflow,
+DIBUANG,healthy,healthy-29-_jpg.rf.6354744195f7ada1faefb39cbdeb43ca.jpg,test,roboflow,
+DIBUANG,healthy,healthy-29-_jpg.rf.9d625c25d8e77c58d3363aef733d7bf1.jpg,test,roboflow,
+DIBUANG,healthy,healthy-29-_jpg.rf.c63746a7fe54f780bd98582c59853883.jpg,test,roboflow,
+DIBUANG,healthy,healthy-29-_jpg.rf.d0c0827c80da39ba9f1e24c0ad065b03.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.1a05bcc74b660b01e0921b11acfa16f8.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.2ad8c909e370885f52e8f54051904454.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.2cab74dc085505ad2164d36254c0a86a.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.47ae68a15df229d86745754f959382a6.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.9e8bb8d9ba9dbf66c880947636a4189c.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.bbf3bb272f80d23e9e584f619ae4fc4e.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.c9b539d313f324a38ad46626f4d64e60.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.d915fead0ef4cad6c87c17747e86ce15.jpg,test,roboflow,
+DIBUANG,healthy,healthy-30-_jpg.rf.dd16ce460636ed97381968a5e7daf0d7.jpg,test,roboflow,
+DIBUANG,healthy,healthy-32-_jpeg_jpg.rf.1c5b92a96d677ae46f781f3fcb709860.jpg,test,roboflow,
+DIBUANG,healthy,healthy-32-_jpeg_jpg.rf.4c81e468b2a394fe05c53e7c67da5372.jpg,test,roboflow,
+DIBUANG,healthy,healthy-32-_jpeg_jpg.rf.601c73c51c974afab2b5c99ab584379d.jpg,test,roboflow,
+DIBUANG,healthy,healthy-34-_jpg.rf.1b5412829410e86680e4d24a58b553d5.jpg,test,roboflow,
+DIBUANG,healthy,healthy-34-_jpg.rf.76175cb9b2d9af14f240b2355a1d7409.jpg,test,roboflow,
+DIBUANG,healthy,healthy-34-_jpg.rf.7bb6b1cfbbf922429c7ba909748dd867.jpg,test,roboflow,
+DIBUANG,wildfire,Lepak_datasetjpg (7).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (8).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (9).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (10).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (14).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (31).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (33).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (34).jpg,test,lepak,
+DIBUANG,wildfire,Lepak_datasetjpg (1).jpg,test,lepak,
+DIBUANG,wildfire,kunyadini_main__e1e74968432dcdd8.jpg,test,lain,
+_review,cmv,IMG_20260822_170348_414.jpg,test,kamera_hp,
+_review,tmv,Lepak_dataset (72).jpg,test,lepak,
+_review,cmv,Lepak_dataset (37).jpg,test,lepak,
+_review,tmv,Lepak_dataset (75).jpg,test,lepak,

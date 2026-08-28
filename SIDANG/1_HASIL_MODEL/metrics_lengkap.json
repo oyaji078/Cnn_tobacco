@@ -1,0 +1,896 @@
+{
+  "best_model": "snapshot_2.keras",
+  "best_model_kind": "snapshot",
+  "best_model_path": "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\models\\best\\best_model.keras",
+  "candidates": [
+    {
+      "name": "snapshot_1.keras",
+      "kind": "snapshot",
+      "path": "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\models\\snapshots\\snapshot_1.keras",
+      "validation": {
+        "loss": 0.22481487691402435,
+        "accuracy": 0.9242424242424242,
+        "macro_f1": 0.9242025227561247,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.8461538461538461,
+            "recall": 1.0,
+            "f1-score": 0.9166666666666666,
+            "support": 22.0
+          },
+          "cmv": {
+            "precision": 1.0,
+            "recall": 0.7083333333333334,
+            "f1-score": 0.8292682926829268,
+            "support": 24.0
+          },
+          "frog_eye": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 21.0
+          },
+          "healthy": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1-score": 0.9523809523809523,
+            "support": 20.0
+          },
+          "tmv": {
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1-score": 0.9302325581395349,
+            "support": 20.0
+          },
+          "wildfire": {
+            "precision": 0.9565217391304348,
+            "recall": 0.88,
+            "f1-score": 0.9166666666666666,
+            "support": 25.0
+          },
+          "accuracy": 0.9242424242424242,
+          "macro avg": {
+            "precision": 0.9302219519610824,
+            "recall": 0.9313888888888889,
+            "f1-score": 0.9242025227561247,
+            "support": 132.0
+          },
+          "weighted avg": {
+            "precision": 0.9325875047218922,
+            "recall": 0.9242424242424242,
+            "f1-score": 0.9215003224858586,
+            "support": 132.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            17,
+            0,
+            2,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            22
+          ]
+        ]
+      },
+      "test": {
+        "loss": 0.28109362721443176,
+        "accuracy": 0.9269662921348315,
+        "macro_f1": 0.9291634653350629,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.90625,
+            "recall": 1.0,
+            "f1-score": 0.9508196721311475,
+            "support": 29.0
+          },
+          "cmv": {
+            "precision": 0.9642857142857143,
+            "recall": 0.84375,
+            "f1-score": 0.9,
+            "support": 32.0
+          },
+          "frog_eye": {
+            "precision": 0.9,
+            "recall": 0.9310344827586207,
+            "f1-score": 0.9152542372881356,
+            "support": 29.0
+          },
+          "healthy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 27.0
+          },
+          "tmv": {
+            "precision": 0.9310344827586207,
+            "recall": 0.9642857142857143,
+            "f1-score": 0.9473684210526315,
+            "support": 28.0
+          },
+          "wildfire": {
+            "precision": 0.875,
+            "recall": 0.8484848484848485,
+            "f1-score": 0.8615384615384616,
+            "support": 33.0
+          },
+          "accuracy": 0.9269662921348315,
+          "macro avg": {
+            "precision": 0.9294283661740558,
+            "recall": 0.9312591742548638,
+            "f1-score": 0.9291634653350629,
+            "support": 178.0
+          },
+          "weighted avg": {
+            "precision": 0.927990777384181,
+            "recall": 0.9269662921348315,
+            "f1-score": 0.9262540920977647,
+            "support": 178.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            27,
+            1,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            27,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            27,
+            0
+          ],
+          [
+            3,
+            0,
+            1,
+            0,
+            1,
+            28
+          ]
+        ]
+      }
+    },
+    {
+      "name": "snapshot_2.keras",
+      "kind": "snapshot",
+      "path": "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\models\\snapshots\\snapshot_2.keras",
+      "validation": {
+        "loss": 0.2270219326019287,
+        "accuracy": 0.9242424242424242,
+        "macro_f1": 0.9243351999404735,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.8148148148148148,
+            "recall": 1.0,
+            "f1-score": 0.8979591836734694,
+            "support": 22.0
+          },
+          "cmv": {
+            "precision": 1.0,
+            "recall": 0.7083333333333334,
+            "f1-score": 0.8292682926829268,
+            "support": 24.0
+          },
+          "frog_eye": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 21.0
+          },
+          "healthy": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1-score": 0.9523809523809523,
+            "support": 20.0
+          },
+          "tmv": {
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1-score": 0.9302325581395349,
+            "support": 20.0
+          },
+          "wildfire": {
+            "precision": 1.0,
+            "recall": 0.88,
+            "f1-score": 0.9361702127659575,
+            "support": 25.0
+          },
+          "accuracy": 0.9242424242424242,
+          "macro avg": {
+            "precision": 0.9322451568828382,
+            "recall": 0.9313888888888889,
+            "f1-score": 0.9243351999404735,
+            "support": 132.0
+          },
+          "weighted avg": {
+            "precision": 0.9355988519361379,
+            "recall": 0.9242424242424242,
+            "f1-score": 0.922076262081555,
+            "support": 132.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            17,
+            0,
+            2,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            22
+          ]
+        ]
+      },
+      "test": {
+        "loss": 0.2823479175567627,
+        "accuracy": 0.9213483146067416,
+        "macro_f1": 0.9233822367377487,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.90625,
+            "recall": 1.0,
+            "f1-score": 0.9508196721311475,
+            "support": 29.0
+          },
+          "cmv": {
+            "precision": 0.9629629629629629,
+            "recall": 0.8125,
+            "f1-score": 0.8813559322033898,
+            "support": 32.0
+          },
+          "frog_eye": {
+            "precision": 0.9032258064516129,
+            "recall": 0.9655172413793104,
+            "f1-score": 0.9333333333333333,
+            "support": 29.0
+          },
+          "healthy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 27.0
+          },
+          "tmv": {
+            "precision": 0.9,
+            "recall": 0.9642857142857143,
+            "f1-score": 0.9310344827586207,
+            "support": 28.0
+          },
+          "wildfire": {
+            "precision": 0.8709677419354839,
+            "recall": 0.8181818181818182,
+            "f1-score": 0.84375,
+            "support": 33.0
+          },
+          "accuracy": 0.9213483146067416,
+          "macro avg": {
+            "precision": 0.92390108522501,
+            "recall": 0.9267474623078072,
+            "f1-score": 0.9233822367377487,
+            "support": 178.0
+          },
+          "weighted avg": {
+            "precision": 0.9226491499201266,
+            "recall": 0.9213483146067416,
+            "f1-score": 0.9199805758776394,
+            "support": 178.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            1,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            28,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            27,
+            0
+          ],
+          [
+            3,
+            0,
+            1,
+            0,
+            2,
+            27
+          ]
+        ]
+      }
+    },
+    {
+      "name": "snapshot_3.keras",
+      "kind": "snapshot",
+      "path": "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\models\\snapshots\\snapshot_3.keras",
+      "validation": {
+        "loss": 0.21513642370700836,
+        "accuracy": 0.9242424242424242,
+        "macro_f1": 0.9242025227561247,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.8461538461538461,
+            "recall": 1.0,
+            "f1-score": 0.9166666666666666,
+            "support": 22.0
+          },
+          "cmv": {
+            "precision": 1.0,
+            "recall": 0.7083333333333334,
+            "f1-score": 0.8292682926829268,
+            "support": 24.0
+          },
+          "frog_eye": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 21.0
+          },
+          "healthy": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1-score": 0.9523809523809523,
+            "support": 20.0
+          },
+          "tmv": {
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1-score": 0.9302325581395349,
+            "support": 20.0
+          },
+          "wildfire": {
+            "precision": 0.9565217391304348,
+            "recall": 0.88,
+            "f1-score": 0.9166666666666666,
+            "support": 25.0
+          },
+          "accuracy": 0.9242424242424242,
+          "macro avg": {
+            "precision": 0.9302219519610824,
+            "recall": 0.9313888888888889,
+            "f1-score": 0.9242025227561247,
+            "support": 132.0
+          },
+          "weighted avg": {
+            "precision": 0.9325875047218922,
+            "recall": 0.9242424242424242,
+            "f1-score": 0.9215003224858586,
+            "support": 132.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            17,
+            0,
+            2,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            22
+          ]
+        ]
+      },
+      "test": {
+        "loss": 0.27060171961784363,
+        "accuracy": 0.9157303370786517,
+        "macro_f1": 0.9180042807515956,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.90625,
+            "recall": 1.0,
+            "f1-score": 0.9508196721311475,
+            "support": 29.0
+          },
+          "cmv": {
+            "precision": 0.9615384615384616,
+            "recall": 0.78125,
+            "f1-score": 0.8620689655172413,
+            "support": 32.0
+          },
+          "frog_eye": {
+            "precision": 0.9032258064516129,
+            "recall": 0.9655172413793104,
+            "f1-score": 0.9333333333333333,
+            "support": 29.0
+          },
+          "healthy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 27.0
+          },
+          "tmv": {
+            "precision": 0.9,
+            "recall": 0.9642857142857143,
+            "f1-score": 0.9310344827586207,
+            "support": 28.0
+          },
+          "wildfire": {
+            "precision": 0.84375,
+            "recall": 0.8181818181818182,
+            "f1-score": 0.8307692307692308,
+            "support": 33.0
+          },
+          "accuracy": 0.9157303370786517,
+          "macro avg": {
+            "precision": 0.9191273779983459,
+            "recall": 0.9215391289744739,
+            "f1-score": 0.9180042807515956,
+            "support": 178.0
+          },
+          "weighted avg": {
+            "precision": 0.9173470739119525,
+            "recall": 0.9157303370786517,
+            "f1-score": 0.9141067089193688,
+            "support": 178.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            1,
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            28,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            27,
+            0
+          ],
+          [
+            3,
+            0,
+            1,
+            0,
+            2,
+            27
+          ]
+        ]
+      }
+    },
+    {
+      "name": "ensemble",
+      "kind": "ensemble",
+      "path": null,
+      "members": [
+        "snapshot_1.keras",
+        "snapshot_2.keras",
+        "snapshot_3.keras"
+      ],
+      "validation": {
+        "loss": 0.22166676819324493,
+        "accuracy": 0.9242424242424242,
+        "macro_f1": 0.9243351999404735,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.8148148148148148,
+            "recall": 1.0,
+            "f1-score": 0.8979591836734694,
+            "support": 22.0
+          },
+          "cmv": {
+            "precision": 1.0,
+            "recall": 0.7083333333333334,
+            "f1-score": 0.8292682926829268,
+            "support": 24.0
+          },
+          "frog_eye": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 21.0
+          },
+          "healthy": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1-score": 0.9523809523809523,
+            "support": 20.0
+          },
+          "tmv": {
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1-score": 0.9302325581395349,
+            "support": 20.0
+          },
+          "wildfire": {
+            "precision": 1.0,
+            "recall": 0.88,
+            "f1-score": 0.9361702127659575,
+            "support": 25.0
+          },
+          "accuracy": 0.9242424242424242,
+          "macro avg": {
+            "precision": 0.9322451568828382,
+            "recall": 0.9313888888888889,
+            "f1-score": 0.9243351999404735,
+            "support": 132.0
+          },
+          "weighted avg": {
+            "precision": 0.9355988519361379,
+            "recall": 0.9242424242424242,
+            "f1-score": 0.922076262081555,
+            "support": 132.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            17,
+            0,
+            2,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            22
+          ]
+        ]
+      },
+      "test": {
+        "loss": 0.2769544720649719,
+        "accuracy": 0.9213483146067416,
+        "macro_f1": 0.9233822367377487,
+        "classification_report": {
+          "brown_spot": {
+            "precision": 0.90625,
+            "recall": 1.0,
+            "f1-score": 0.9508196721311475,
+            "support": 29.0
+          },
+          "cmv": {
+            "precision": 0.9629629629629629,
+            "recall": 0.8125,
+            "f1-score": 0.8813559322033898,
+            "support": 32.0
+          },
+          "frog_eye": {
+            "precision": 0.9032258064516129,
+            "recall": 0.9655172413793104,
+            "f1-score": 0.9333333333333333,
+            "support": 29.0
+          },
+          "healthy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 27.0
+          },
+          "tmv": {
+            "precision": 0.9,
+            "recall": 0.9642857142857143,
+            "f1-score": 0.9310344827586207,
+            "support": 28.0
+          },
+          "wildfire": {
+            "precision": 0.8709677419354839,
+            "recall": 0.8181818181818182,
+            "f1-score": 0.84375,
+            "support": 33.0
+          },
+          "accuracy": 0.9213483146067416,
+          "macro avg": {
+            "precision": 0.92390108522501,
+            "recall": 0.9267474623078072,
+            "f1-score": 0.9233822367377487,
+            "support": 178.0
+          },
+          "weighted avg": {
+            "precision": 0.9226491499201266,
+            "recall": 0.9213483146067416,
+            "f1-score": 0.9199805758776394,
+            "support": 178.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            1,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            28,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            27,
+            0
+          ],
+          [
+            3,
+            0,
+            1,
+            0,
+            2,
+            27
+          ]
+        ]
+      }
+    }
+  ],
+  "onnx_export": {
+    "onnx_output_path": "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\..\\backend-go\\models\\best_model.onnx",
+    "local_best_onnx": "D:\\cnn_tobacco\\cnn_tobacco\\tobacco-leaf-disease-app\\training-python\\models\\best\\best_model.onnx",
+    "validation": {
+      "input_name": "input_image",
+      "output_name": "probabilities",
+      "sample_count": 8,
+      "max_abs_diff": 6.183981895446777e-07,
+      "class_match_rate": 1.0
+    }
+  },
+  "manual_override": {
+    "sebelumnya": "ensemble",
+    "alasan": "Ensemble menang atas snapshot terbaik dengan selisih macro F1 validation yang berada di taraf derau, sementara biayanya nyata: ONNX dua kali lebih besar dan inferensi menjalankan tiga backbone. Snapshot dipilih dari validation, bukan test.",
+    "dijalankan_oleh": "src/use_single_snapshot.py"
+  }
+}
